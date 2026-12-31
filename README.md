@@ -1,95 +1,60 @@
-# CHATKORA Storefront – Mockup v0.6
+# CHATKORA Storefront
 
-A responsive, interactive Next.js storefront concept for CHATKORA. This is a design/prototype baseline only; it is not a production commerce implementation.
+Next.js storefront prototype deployed to the existing Cloudflare Worker `chatkora` using the OpenNext Cloudflare adapter.
 
-## Technology
-- Next.js 15.5.31 / React 19 / TypeScript
-- OpenNext Cloudflare adapter 1.21.2
-- Wrangler 4.177.0
-- Cloudflare Workers deployment configuration
-- Lucide React icons
+## Stack
 
-## Run locally
+- Next.js 15.5.31
+- React 19.1.0
+- TypeScript 5
+- `@opennextjs/cloudflare` 1.21.2
+- Cloudflare Workers
+
+## Local development
+
 ```bash
-npm install
+npm ci
 npm run dev
 ```
-Open http://localhost:3000.
 
-## Build / Cloudflare preview
+Open `http://localhost:3000`.
+
+## Build and deploy
+
+The project is configured for Cloudflare Workers through OpenNext. `wrangler.jsonc` is consumed internally by the adapter; no separate manual Wrangler workflow is required.
+
 ```bash
 npm run build
 npm run preview
+npm run deploy
 ```
-Deploy only after environment and Cloudflare service configuration have been reviewed:
+
+For Cloudflare Workers Builds, connect `rajesh-machha/chatkora`, use `/` as the root directory, select `main` as the production branch, and set the build command to:
+
 ```bash
 npm run deploy
 ```
 
-## Prototype interactions
-- Responsive navigation
-- Product cards and add-to-bag actions
-- Shopping bag drawer with quantity controls and subtotal
-- B2B enquiry modal with local demo confirmation
+Configure the Cloudflare account credentials required by Workers Builds as protected secrets in the Cloudflare dashboard. Never commit API tokens, account secrets, `.dev.vars`, or local credentials.
 
-## Important prototype boundaries
-- Product pack visuals are individual crops extracted from the user-supplied CHATKORA packaging graphics. They are raster source-art extractions, not studio product photography or print-ready packaging files.
-- Displayed prices are placeholders, not approved commercial prices.
-- Product availability and shelf-life claims are intentionally not asserted.
-- Checkout, payment, customer accounts, inventory, order management and enquiry submission are not connected.
-- The logo image in `public/brand/` is a reference crop from the approved CHATKORA Brand Identity Guidelines v1.2 page. It is not the original transparent master asset. Replace it with the approved transparent master PNG when that exact asset is available in the project working files. Do not redraw or alter the logo.
+## Cloudflare configuration
 
-## Version
-v0.2 – Balanced heritage-meets-contemporary visual refinement, 31 December 2026.
+- Worker name: `chatkora`
+- Worker entry: `.open-next/worker.js`
+- Static assets: `.open-next/assets`
+- Compatibility flag: `nodejs_compat`
+- Self-reference service binding: `WORKER_SELF_REFERENCE` → `chatkora`
 
-v0.3 – Product packaging concept refinement, 31 December 2026.
-- Refined the 250 g glass jar concept with a clearer glass silhouette, metallic-look lid, heritage label hierarchy and weight marker.
-- Refined the 200 g resealable stand-up pouch concept with visible top seal/zipper cues, label hierarchy and a small illustrative product window.
-- Reworked the 15 g three-side-seal single-serve sachet into a horizontal flat-pack concept with sealed edges and easy-tear notch cue.
-- Updated the B2B visual stack to reflect the single-serve sachet format.
-- Preserved existing navigation, cart and B2B demo interactions.
-- All pack artwork remains conceptual; final dimensions, materials, claims, artwork and regulatory declarations require approval and validation.
+Keep the service binding name aligned with the deployed Worker. Confirm the account, Worker name, compatibility date, and bindings in the Cloudflare dashboard before production deployment.
 
+## Storefront scope
 
-## v0.2 refinement notes
-- Applied the balanced heritage-meets-contemporary food-commerce direction.
-- Removed duplicate CHATKORA text beside the full approved logo artwork in the header.
-- Updated site typography to align more closely with the brand direction: Poppins for interface emphasis, Lato for body copy, and retained Playfair Display for editorial headings.
-- Refined hero messaging, spacing, visual scale, product-card hierarchy and footer brand presentation.
-- Preserved the v0.1 product/cart and B2B demo interactions.
-- The logo asset remains a reference crop from the approved brand artwork; replace it with the exact approved transparent master asset before production.
-- Prices and product visuals remain illustrative; no checkout, payment or enquiry transmission is connected.
+This is a frontend prototype. Product images are stored under `public/products/`. Displayed prices are placeholders. Checkout, payment processing, customer accounts, inventory, order management, and live B2B enquiry submission are not connected.
 
+Packaging claims, nutritional values, FSSAI details, shelf-life statements, and other product declarations are provisional and must be validated before publication or sale.
 
-## v0.5 – Extracted packaging assets integrated (31 December 2026)
-- Reverted the rejected v0.4 direction; v0.3 is the code baseline for this release.
-- Extracted individual front-facing product visuals for the 15 g single-serving sachet, 200 g retail pouch and 250 g glass jar from the supplied CHATKORA packaging artwork.
-- Replaced CSS-drawn pack concepts in product cards, cart thumbnails, homepage hero and B2B visual area with the extracted product images.
-- Added source-crop fallback files alongside the transparent-cutout versions under `public/products/`.
-- Kept the complete portfolio graphics out of the storefront; they are source material only.
-- No packaging claims, nutritional values, FSSAI details or other product claims have been approved or newly introduced by this change. Existing placeholder prices and prototype-only commerce behaviours remain unchanged.
-- Extraction quality is constrained by the supplied composite graphics. Higher-resolution isolated product renders can replace these assets later without changing the product-image integration approach.
+## Release notes
 
+**v0.9 storefront baseline** — Modern product-led hero, supplied product renders, and typography/readability refinements.
 
-## v0.6 asset packaging correction
-This corrective package includes all six product image assets under `public/products/` referenced by the storefront. The three display assets are `chatkora-15g-sachet.webp`, `chatkora-200g-pouch.webp`, and `chatkora-250g-glass-jar.webp`; corresponding source crops are retained alongside them.
-
-
-## v0.8 — Premium product image integration
-
-Integrated the five user-supplied transparent product renders: 15 g sachet, 100 g pack, 200 g pack, 250 g glass jar and 5 kg food-service tub. The 15 g, 200 g and 250 g products remain the featured initial launch formats. The 100 g and 5 kg formats are shown separately as planned concepts, not live offers. Product claims, pricing and regulatory details remain provisional.
-
-
-## v0.8 — Modern product-led hero
-
-- Reworked the homepage hero into an editorial copy panel paired with a deep-green product stage.
-- Featured the supplied 15 g sachet, 200 g pouch and 250 g glass jar renders at larger scale.
-- Added format labels, subtle botanical accents, layered lighting and responsive mobile composition.
-- Existing product catalogue, cart demo and B2B enquiry demo are retained.
-
-
-## v0.9 — Typography and readability pass
-- Increased desktop navigation and header action text sizes.
-- Raised body copy, product information, buttons, footer links, modal labels and cart text for readability.
-- Adjusted mobile typography separately to preserve responsive layout.
-- Kept very small decorative lettering inside product artwork and ornamental elements intentionally compact.
+**Worker integration v1.2 Clean** — Documentation consolidated; deployment instructions and project configuration are presented in one consistent place. Storefront UI and product assets are unchanged from the v0.9-based integration package.
