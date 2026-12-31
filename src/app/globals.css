@@ -1489,3 +1489,15 @@
     flex-wrap:wrap;
   }
 }
+
+/* CHATKORA v1.3.126 — Left-align footer policy links on mobile. */
+@media (max-width:680px){
+  .footer-policy-links{
+    display:flex;
+    width:100%;
+    margin-left:0;
+    justify-content:flex-start;
+    align-self:flex-start;
+    text-align:left;
+  }
+}

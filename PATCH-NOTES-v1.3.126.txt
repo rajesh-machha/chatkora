@@ -1,0 +1,21 @@
+CHATKORA v1.3.126 — Mobile Footer Privacy Line Left Alignment
+
+Baseline: CHATKORA v1.3.125 working folder, based on public(3).zip and carrying forward accepted patches through v1.3.125.
+
+Changed file:
+- src/app/globals.css
+
+Change:
+- On mobile widths (max-width: 680px), the Privacy · Terms · Shipping & Returns link group now occupies a full-width row and is explicitly left-aligned.
+- Removed the desktop-oriented auto left margin from the mobile policy link group.
+- Desktop and tablet footer alignment remain unchanged.
+
+Scope:
+- CSS-only change.
+- No content, links, functionality, imagery, or other layout sections changed.
+
+Validation:
+- Confirmed the footer markup uses .footer-policy-links for the Privacy, Terms, and Shipping & Returns links.
+- Confirmed the override is scoped to the mobile breakpoint and follows the existing footer styles.
+- ZIP integrity checked.
+- A full Next.js build and live-device/browser visual regression test were not run in this environment.
