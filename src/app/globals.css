@@ -1490,14 +1490,41 @@
   }
 }
 
-/* CHATKORA v1.3.126 — Left-align footer policy links on mobile. */
+/* CHATKORA v1.3.128 — Icon-only back-to-top control for policy pages. */
+.policy-back-to-top{
+  position:fixed;
+  right:clamp(18px,3vw,34px);
+  bottom:clamp(18px,3vw,30px);
+  z-index:80;
+  display:grid;
+  place-items:center;
+  width:46px;
+  height:46px;
+  padding:0;
+  color:#fffaf0;
+  background:#315b3d;
+  border:1px solid rgba(255,255,255,.28);
+  border-radius:50%;
+  box-shadow:0 8px 24px rgba(25,48,31,.2);
+  cursor:pointer;
+  transition:background .2s ease,transform .2s ease,box-shadow .2s ease;
+}
+.policy-back-to-top:hover{background:#a47c38;transform:translateY(-3px);box-shadow:0 11px 27px rgba(25,48,31,.24)}
+.policy-back-to-top:focus-visible{outline:3px solid #d99a42;outline-offset:4px}
+@media(max-width:680px){.policy-back-to-top{right:17px;bottom:18px;width:43px;height:43px}}
+@media(prefers-reduced-motion:reduce){.policy-back-to-top{transition:none}}
+
+/* CHATKORA v1.3.129 — Lock footer policy links to the left on mobile.
+   Keep this override after all footer and responsive rules so later visual
+   refinements cannot restore the desktop auto-margin/right alignment. */
 @media (max-width:680px){
-  .footer-policy-links{
-    display:flex;
-    width:100%;
-    margin-left:0;
+  .footer-bottom .footer-policy-links{
+    display:inline-flex;
     justify-content:flex-start;
     align-self:flex-start;
-    text-align:left;
+    width:100%;
+    margin-left:0!important;
+    margin-right:auto;
+    text-align:left!important;
   }
 }

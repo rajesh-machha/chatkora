@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import BackToTop from './back-to-top';
 
 type PolicySection = { title: string; paragraphs?: string[]; bullets?: string[] };
 type PolicyPageProps = { eyebrow: string; title: string; intro: string; updated: string; sections: PolicySection[] };
@@ -51,6 +52,8 @@ export default function PolicyPage({ eyebrow, title, intro, updated, sections }:
         <section className="policy-contact"><div className="policy-contact-symbol" aria-hidden="true">✳</div><div className="policy-contact-copy"><span className="eyebrow">NEED A HAND?</span><h2>We’re happy to help.</h2><p>For questions about this policy, reach out to the CHATKORA customer-care team. We’ll be glad to hear from you.</p><a href="mailto:customercare@chatkora.in">customercare@chatkora.in <span aria-hidden="true">↗</span></a></div></section>
       </article>
     </div>
+
+    <BackToTop />
 
     <footer className="policy-footer"><Link href="/" className="policy-footer-brand" aria-label="CHATKORA home"><img src="/brand/chatkora-approved-logo-reference.png" alt="CHATKORA — Flavour That Brings Food Alive." /></Link><nav aria-label="Policy pages"><Link href="/privacy">Privacy</Link><Link href="/terms">Terms</Link><Link href="/shipping-returns">Shipping &amp; Returns</Link></nav><span>Flavour That Brings Food Alive.</span></footer>
   </main>;
