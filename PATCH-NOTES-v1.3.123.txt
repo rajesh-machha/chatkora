@@ -1,0 +1,10 @@
+CHATKORA v1.3.123 — 200 g Product Card Pouch Label
+
+Change:
+- Updated the 200 g product card size/format text from “200 g · Resealable pouch” to “200 g · Pouch”.
+- The same product data drives both the product image caption and product information, so both now display the shorter wording consistently.
+
+Scope:
+- Updated src/app/page.tsx.
+- Carried forward the latest src/app/globals.css from v1.3.122 to preserve the previously requested hero decoration removal and mobile footer policy alignment.
+- No other product details or behaviour changed.
