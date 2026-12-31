@@ -1,0 +1,18 @@
+CHATKORA v1.3.95 — Policy Footer Brand Logo Alignment
+
+Baseline: v1.3.94 Editorial Policy Experience Redesign.
+
+Change:
+- Replaced the plain-text CHATKORA footer link on Privacy Policy, Terms & Conditions, and Shipping & Returns with the approved CHATKORA brand logo used in the policy-page header.
+- Retained the homepage link and accessible brand alt text/label.
+- Added responsive footer logo sizing for desktop and mobile.
+- Preserved policy navigation links and their existing hover/focus styling.
+
+Files:
+- src/components/policy-page.tsx
+- src/app/globals.css
+
+Validation:
+- Source inspection confirms the shared policy component applies the logo to all three policy routes.
+- ZIP integrity checked.
+- Next.js build and browser visual regression tests not run.

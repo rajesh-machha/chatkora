@@ -57,7 +57,7 @@ export default function Home(){
   <section className="hero hero-modern" id="top">
    <div className="hero-copy hero-modern-copy">
     <div className="hero-kicker"><span className="kicker-dot"/> THE SIGNATURE MINT CHUTNEY <span className="kicker-rule"/></div>
-    <h1>A little dip.<br/><em>A lot of delight.</em></h1>
+    <h1><span className="hero-headline-first">A little dip.<img className="hero-headline-leaf" src="/brand/chatkora-three-leaf-clean.webp" alt="" aria-hidden="true" /></span><br/><em>A lot of delight.</em></h1>
     <p>Meet the vibrant sidekick your favourite foods have been waiting for. CHATKORA brings a lively mint-chutney moment to snacks, meals and menus.</p>
     <div className="hero-actions"><button className="button button-dark" onClick={()=>scroll('shop')}>Discover the range <ArrowRight size={17}/></button><button className="text-link" onClick={()=>scroll('story')}>The story behind the flavour <ArrowUpRight size={16}/></button></div>
     <div className="hero-highlights"><span><i><Leaf size={15}/></i><b>Mint-led flavour</b></span><span><i><Utensils size={15}/></i><b>Made for every table</b></span></div>

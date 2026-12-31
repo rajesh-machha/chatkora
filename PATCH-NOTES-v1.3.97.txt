@@ -1,0 +1,18 @@
+CHATKORA v1.3.97 – Rollback of Footer Three-Leaf Tagline Accent
+
+Purpose:
+- Reverts only the misunderstood v1.3.96 footer tagline/three-leaf addition.
+- Removes the three-leaf icon and “A little dip. A lot of delight.” text from the homepage footer.
+- Restores the previous footer brand area containing only the approved CHATKORA logo.
+
+Preserved:
+- All changes through v1.3.95, including the policy-page footer brand logo and v1.3.94 editorial policy redesign.
+- Existing footer navigation, contact details, social icons, policy links and styling.
+- Frozen v1.3.91 baseline remains untouched.
+
+Files:
+- src/app/page.tsx
+- src/app/globals.css
+
+Apply on top of v1.3.96. This is a rollback patch; it does not undo any earlier release.
+Validation: source anchors checked and ZIP integrity checked. Next.js build and browser visual regression tests have not been run.

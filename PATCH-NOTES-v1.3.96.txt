@@ -1,0 +1,17 @@
+CHATKORA v1.3.96 – Footer Three-Leaf Tagline Accent
+
+Changes:
+- Added the approved three-leaf brand mark beside the footer tagline.
+- Added the footer tagline: “A little dip. A lot of delight.”
+- Preserved the existing footer logo, navigation columns, contact details, social icons and policy links.
+- Added responsive sizing for the leaf mark and tagline.
+
+Files:
+- src/app/page.tsx
+- src/app/globals.css
+
+Asset:
+- Reuses the existing public/brand/chatkora-three-leaf-clean.webp asset; no new asset file is required.
+
+Apply on top of CHATKORA v1.3.95. This patch does not alter the frozen v1.3.91 baseline.
+Validation: source anchors checked and ZIP integrity checked. Next.js build and browser visual regression tests have not been run.
