@@ -21,7 +21,7 @@ function Pack({kind}:{kind:PackKind}) {
  return <div className={`pack pack-${kind}`}><img className="pack-photo" src={asset.src} alt={asset.alt}/></div>;
 }
 export default function Home(){
- const [cart,setCart]=useState<Record<string,number>>({}); const [cartOpen,setCartOpen]=useState(false); const [menuOpen,setMenuOpen]=useState(false); const [b2bOpen,setB2bOpen]=useState(false); const [sent,setSent]=useState(false); const [activeNav,setActiveNav]=useState('');
+ const [cart,setCart]=useState<Record<string,number>>({}); const [cartOpen,setCartOpen]=useState(false); const [menuOpen,setMenuOpen]=useState(false); const [b2bOpen,setB2bOpen]=useState(false); const [sent,setSent]=useState(false); const [activeNav,setActiveNav]=useState(''); const [heroSlide,setHeroSlide]=useState(0);
  useEffect(()=>{
   const sectionIds=['shop','story','experience','b2b'];
   const updateActiveNav=()=>{
@@ -41,6 +41,13 @@ export default function Home(){
    window.removeEventListener('resize',updateActiveNav);
   };
  },[]);
+ // Keep the hero carousel running independently of navigation and other UI state.
+ useEffect(()=>{
+  const rotationId=window.setInterval(()=>{
+   setHeroSlide(currentSlide=>(currentSlide+1)%3);
+  },2000);
+  return ()=>window.clearInterval(rotationId);
+ },[]);
  const count=Object.values(cart).reduce((a,b)=>a+b,0); const total=useMemo(()=>products.reduce((s,p)=>s+(cart[p.id]||0)*p.price,0),[cart]);
  const add=(id:string)=>setCart(v=>({...v,[id]:(v[id]||0)+1})); const change=(id:string,delta:number)=>setCart(v=>({...v,[id]:Math.max(0,(v[id]||0)+delta)}));
  const scroll=(id:string)=>{setActiveNav(id);document.getElementById(id)?.scrollIntoView({behavior:'smooth'});setMenuOpen(false)};
@@ -58,16 +65,20 @@ export default function Home(){
    <div className="hero-art hero-modern-art">
     <div className="hero-stage-glow"/><div className="stage-ring stage-ring-one"/><div className="stage-ring stage-ring-two"/>
     <div className="hero-stage-topline"><span>MEET YOUR NEW TABLE FAVOURITE</span><span>CHATKORA®</span></div>
-    <div className="hero-product-family hero-modern-family">
-     <div className="hero-product hero-sachet"><Pack kind="sachet"/></div>
-     <div className="hero-product hero-pouch"><Pack kind="pouch"/></div>
-     <div className="hero-product hero-jar"><Pack kind="jar"/></div>
+    <div className="hero-product-family hero-modern-family hero-carousel" aria-roledescription="carousel" aria-label="CHATKORA product formats">
+     {(['sachet','pouch','jar'] as const).map((kind,index)=>{
+      const position=(index-heroSlide+3)%3;
+      const slot=position===0?'active':position===1?'right':'left';
+      return <div className={`hero-product hero-carousel-product hero-carousel-${slot}`} key={kind} aria-hidden={position!==0}>
+       <Pack kind={kind}/>
+      </div>;
+     })}
     </div>
-    <div className="hero-product-label label-sachet"><b>15 g</b><span>ON-THE-GO</span></div>
-    <div className="hero-product-label label-pouch"><b>200 g</b><span>EVERYDAY</span></div>
-    <div className="hero-product-label label-jar"><b>250 g</b><span>SIGNATURE JAR</span></div>
+    <div className="hero-carousel-caption" aria-live="polite">
+     {heroSlide===0?<><b>15 g</b><span>ON-THE-GO</span></>:heroSlide===1?<><b>200 g</b><span>EVERYDAY</span></>:<><b>250 g</b><span>SIGNATURE JAR</span></>}
+    </div>
+
     <div className="hero-stage-footer"><span className="stage-flourish">✳</span><b>One signature flavour.</b><span>Three ways to enjoy.</span><span className="stage-flourish">✳</span></div>
-    <div className="mint-leaf leaf-a">✦</div><div className="mint-leaf leaf-b">✦</div>
    </div>
   </section>
   <section className="trust-strip"><div><Leaf/><span>Big flavour, everyday joy</span></div><div><Sparkles/><span>Inspired by Indian kitchens</span></div><div><Utensils/><span>At home or on the menu</span></div><div><PackageCheck/><span>Thoughtful pack formats</span></div></section>

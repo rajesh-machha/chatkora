@@ -1,18 +1,13 @@
-CHATKORA Storefront — v1.3.30 Patch
-Restore Header Link Mouse Hover Effect
+CHATKORA Storefront — v1.3.47
+Hero Decorative Symbol Visibility Fix
 
-Baseline: v1.3.29 — Header Active-Link Color Fix.
-Changed file:
-- src/app/globals.css — complete stylesheet with a final hover-state override.
-Unchanged file:
-- src/app/page.tsx — included unchanged.
+Change:
+- Brightened both hero-stage-footer ✳ decorative symbols to warm luminous gold.
+- Added a restrained gold/orange glow and subtle shadow for contrast.
+- Preserved their existing placement and responsive sizing (with a modest mobile size adjustment).
 
-Fix:
-- Restores the original header link hover colour from the baseline stylesheet: var(--orange).
-- Keeps the active section link deep green (#075D2A) with mint underline (#6FBF3D) when not hovered.
-- On mouse hover, the hovered header link changes to the original orange hover colour.
-- Active-section tracking and all other navigation behavior from v1.3.29 remain unchanged.
-- Product shadows and all previously approved product styling remain unchanged.
+Files:
+- src/app/globals.css (complete stylesheet)
+- src/app/page.tsx (included unchanged for a self-contained patch)
 
-Validation:
-No npm build, Cloudflare preview or browser visual test was run.
+Validation: Source-level patch only. npm build and browser visual validation have not been run.

@@ -134,7 +134,7 @@
 
 /* v0.8 — modern product-led hero: editorial copy + immersive product stage */
 .hero.hero-modern{
- min-height:690px; padding:58px 6.5% 54px; grid-template-columns:minmax(370px,.88fr) minmax(520px,1.12fr); gap:3.2%; align-items:center;
+ min-height:540px; padding:30px 6.5% 30px; grid-template-columns:minmax(370px,.88fr) minmax(520px,1.12fr); gap:3.2%; align-items:center;
  background:linear-gradient(112deg,#fff9eb 0%,#fff7e6 47%,#f2edda 100%);
 }
 .hero-modern:before{content:"";position:absolute;left:-170px;top:-235px;width:470px;height:470px;border-radius:50%;background:radial-gradient(circle,#e8f0d6 0%,#edf1df 38%,transparent 70%);opacity:.8;pointer-events:none}
@@ -151,7 +151,7 @@
 .hero-highlights{display:flex;gap:25px;margin-top:45px;align-items:center;flex-wrap:wrap}
 .hero-highlights>span{display:flex;align-items:center;gap:9px;color:#35533b;font:600 10px 'Poppins',sans-serif}
 .hero-highlights i{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#e8eedc;color:var(--green);font-style:normal}
-.hero-modern-art{min-height:555px;isolation:isolate;border-radius:5px;overflow:hidden;background:radial-gradient(ellipse at 50% 44%,#1a7a3b 0%,#0b5b2d 40%,#064322 75%,#042f1b 100%);box-shadow:0 24px 55px #173d252b;display:flex;align-items:center;justify-content:center}
+.hero-modern-art{min-height:460px;isolation:isolate;border-radius:5px;overflow:hidden;background:radial-gradient(ellipse at 50% 44%,#1a7a3b 0%,#0b5b2d 40%,#064322 75%,#042f1b 100%);box-shadow:0 24px 55px #173d252b;display:flex;align-items:center;justify-content:center}
 .hero-modern-art:before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,#ffffff0b 0%,transparent 42%,#001b102c 100%);z-index:-1}
 .hero-stage-glow{position:absolute;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,#c5d87a2e 0%,#9cbf5720 43%,transparent 70%);top:48%;left:50%;transform:translate(-50%,-50%);z-index:0}
 .stage-ring{position:absolute;border:1px solid #e6d58a3d;border-radius:50%;z-index:0;pointer-events:none}
@@ -164,14 +164,14 @@
 .hero-modern-family .hero-pouch{width:245px;height:380px;z-index:3}
 .hero-modern-family .hero-jar{width:175px;height:315px;margin-left:-8px;z-index:2}
 .hero-product-label{position:absolute;z-index:5;bottom:76px;display:flex;flex-direction:column;align-items:center;gap:2px;color:#fff6d9;text-shadow:0 1px 5px #002c19}
-.hero-product-label b{font:700 15px 'Poppins',sans-serif}.hero-product-label span{font:600 7px 'Poppins',sans-serif;letter-spacing:.14em;color:#d8e7b8}
+.hero-product-label b{font:700 15px 'Poppins',sans-serif}.hero-product-label span{font:600 7px 'Poppins',sans-serif;letter-spacing:.14em;color:#075d2a}
 .label-sachet{left:17%}.label-pouch{left:47%;transform:translateX(-50%)}.label-jar{right:12%}
 .hero-stage-footer{position:absolute;bottom:22px;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:11px;color:#fff4d4;z-index:4;font:500 10px 'Poppins',sans-serif}
 .hero-stage-footer b{font-weight:700}.hero-stage-footer>span:not(.stage-flourish){color:#c7dcae}.stage-flourish{color:#e9c96b;font-size:16px}
-.mint-leaf{position:absolute;color:#b5d66a;opacity:.72;font-size:35px;z-index:1}.leaf-a{top:18%;left:9%;transform:rotate(-25deg)}.leaf-b{right:8%;top:29%;font-size:25px;transform:rotate(24deg)}
+@media(min-width:821px) and (max-height:850px){.hero.hero-modern{min-height:500px;padding-top:22px;padding-bottom:22px}.hero-modern-art{min-height:430px}.hero-modern-copy{padding-top:4px;padding-bottom:4px}.hero-highlights{margin-top:25px}}
 @media(max-width:1100px){.hero.hero-modern{grid-template-columns:minmax(310px,.85fr) minmax(440px,1.15fr);padding-left:5%;padding-right:5%;gap:2%}.hero-modern-art{min-height:510px}.hero-modern-family{transform:scale(.92)}.hero-modern h1{font-size:clamp(54px,6.3vw,72px)}}
 @media(max-width:820px){.hero.hero-modern{grid-template-columns:1fr;gap:25px;padding:48px 6% 35px}.hero-modern-copy{max-width:650px}.hero-modern h1{font-size:clamp(55px,9vw,76px)}.hero-modern-art{min-height:510px}.hero-highlights{margin-top:30px}}
-@media(max-width:680px){.hero.hero-modern{padding:40px 5% 25px;gap:22px}.hero-modern h1{font-size:clamp(49px,12.8vw,65px);margin:22px 0 16px}.hero-modern-copy>p{font-size:13px;line-height:1.75;margin-bottom:21px}.hero-modern .hero-actions{gap:16px}.hero-modern .text-link{font-size:10px}.hero-highlights{gap:12px;margin-top:25px}.hero-highlights>span{font-size:8px}.hero-highlights i{width:26px;height:26px}.hero-modern-art{min-height:405px;border-radius:4px}.hero-stage-topline{top:17px;left:15px;right:15px;font-size:6px}.stage-ring-one{width:300px;height:300px}.stage-ring-two{width:355px;height:355px}.hero-modern-family{height:320px;padding:16px 7px 28px;transform:none;gap:0}.hero-modern-family .hero-sachet{width:68px;height:190px;margin-right:-4px}.hero-modern-family .hero-pouch{width:155px;height:260px}.hero-modern-family .hero-jar{width:110px;height:215px;margin-left:-5px}.hero-product-label{bottom:59px}.hero-product-label b{font-size:11px}.hero-product-label span{font-size:5px}.label-sachet{left:12%}.label-pouch{left:49%}.label-jar{right:8%}.hero-stage-footer{bottom:17px;gap:7px;font-size:8px}.stage-flourish{font-size:12px}.mint-leaf{font-size:23px}.leaf-a{top:16%;left:5%}.leaf-b{right:4%;top:26%}}
+@media(max-width:680px){.hero.hero-modern{padding:40px 5% 25px;gap:22px}.hero-modern h1{font-size:clamp(49px,12.8vw,65px);margin:22px 0 16px}.hero-modern-copy>p{font-size:13px;line-height:1.75;margin-bottom:21px}.hero-modern .hero-actions{gap:16px}.hero-modern .text-link{font-size:10px}.hero-highlights{gap:12px;margin-top:25px}.hero-highlights>span{font-size:8px}.hero-highlights i{width:26px;height:26px}.hero-modern-art{min-height:405px;border-radius:4px}.hero-stage-topline{top:17px;left:15px;right:15px;font-size:6px}.stage-ring-one{width:300px;height:300px}.stage-ring-two{width:355px;height:355px}.hero-modern-family{height:320px;padding:16px 7px 28px;transform:none;gap:0}.hero-modern-family .hero-sachet{width:68px;height:190px;margin-right:-4px}.hero-modern-family .hero-pouch{width:155px;height:260px}.hero-modern-family .hero-jar{width:110px;height:215px;margin-left:-5px}.hero-product-label{bottom:59px}.hero-product-label b{font-size:11px}.hero-product-label span{font-size:5px}.label-sachet{left:12%}.label-pouch{left:49%}.label-jar{right:8%}.hero-stage-footer{bottom:17px;gap:7px;font-size:8px}.stage-flourish{font-size:12px}}
 
 
 /* v0.9 — storefront typography and readability pass */
@@ -362,10 +362,6 @@
 }
 .stage-flourish{
   color:#a77b2c;
-}
-.mint-leaf{
-  color:#477b3b;
-  opacity:.48;
 }
 
 
@@ -747,4 +743,347 @@
 */
 .nav a:hover{
   color:var(--orange);
+}
+
+
+/* CHATKORA v1.3.31 — Zero mobile spacing between hero product images.
+   Mobile only. Preserve the existing 1.3x image dimensions and desktop layout.
+*/
+@media (max-width:680px){
+  .hero-modern-family{
+    gap:0 !important;
+    column-gap:0 !important;
+  }
+  .hero-modern-family .hero-sachet{
+    margin-right:0 !important;
+  }
+  .hero-modern-family .hero-pouch{
+    margin-left:0 !important;
+    margin-right:0 !important;
+  }
+  .hero-modern-family .hero-jar{
+    margin-left:0 !important;
+  }
+}
+
+
+/* CHATKORA v1.3.32 — Fit all three hero products within mobile showcase.
+   The enlarged wrappers total about 510px, wider than a phone viewport.
+   Scale the complete product family responsively and centre it so the
+   sachet and jar remain fully visible while retaining their proportions.
+*/
+@media (max-width:680px){
+  .hero-modern-family{
+    position:relative;
+    left:50%;
+    width:510px;
+    max-width:none;
+    margin-left:-255px;
+    justify-content:center;
+    flex-wrap:nowrap;
+    transform:scale(clamp(.68, calc((100vw - 24px) / 510), .78));
+    transform-origin:top center;
+    overflow:visible;
+  }
+}
+
+
+/* CHATKORA v1.3.33 — Hero product scale, spacing and vertical positioning.
+   Mobile: scale only the three product wrappers to 75%; move sachet up 30px.
+   Desktop: add clear separation between product wrappers and lift the two
+   outer products by 20px. Captions and surrounding showcase elements remain
+   in their existing positions.
+*/
+@media (max-width:680px){
+  .hero-modern-family .hero-sachet,
+  .hero-modern-family .hero-pouch,
+  .hero-modern-family .hero-jar{
+    transform:scale(.75);
+    transform-origin:center bottom;
+  }
+  .hero-modern-family .hero-sachet{
+    transform:translateY(-30px) scale(.75);
+  }
+}
+@media (min-width:681px){
+  .hero-modern-family{
+    gap:16px;
+    column-gap:16px;
+  }
+  .hero-modern-family .hero-sachet{
+    margin-right:0;
+    transform:translateY(-20px);
+  }
+  .hero-modern-family .hero-pouch{
+    margin-left:0;
+    margin-right:0;
+  }
+  .hero-modern-family .hero-jar{
+    margin-left:0;
+    transform:translateY(-20px);
+  }
+}
+
+
+/* CHATKORA v1.3.34 — Responsive mobile hero product family.
+   Replace the fixed 510px transformed family with three proportional flex
+   items sized against the actual available showcase width. This makes the
+   visual products fit on narrow phones without relying on parent transforms.
+   Desktop rules from v1.3.33 remain unchanged.
+*/
+@media (max-width:680px){
+  .hero-modern-family{
+    position:relative;
+    left:auto;
+    width:100%;
+    max-width:100%;
+    height:455px;
+    box-sizing:border-box;
+    margin-left:0;
+    padding:16px 8px 28px;
+    display:flex;
+    flex-wrap:nowrap;
+    align-items:flex-end;
+    justify-content:space-between;
+    gap:0;
+    column-gap:0;
+    transform:none;
+    transform-origin:center center;
+    overflow:visible;
+  }
+  .hero-modern-family .hero-product{
+    box-sizing:border-box;
+    min-width:0;
+    flex-shrink:1;
+    margin-left:0;
+    margin-right:0;
+  }
+  .hero-modern-family .hero-sachet{
+    flex:0 1 18%;
+    width:18%;
+    height:auto;
+    aspect-ratio:93.6 / 247;
+    transform:translateY(-30px);
+    transform-origin:center bottom;
+  }
+  .hero-modern-family .hero-pouch{
+    flex:0 1 46%;
+    width:46%;
+    height:auto;
+    aspect-ratio:240.5 / 390;
+    transform:none;
+  }
+  .hero-modern-family .hero-jar{
+    flex:0 1 34%;
+    width:34%;
+    height:auto;
+    aspect-ratio:175.5 / 331.5;
+    transform:none;
+  }
+  .hero-modern-family .hero-product .pack{
+    width:100%;
+    height:100%;
+  }
+  .hero-modern-family .hero-product .pack-photo{
+    width:100%;
+    height:100%;
+    object-fit:contain;
+    object-position:center bottom;
+  }
+}
+
+
+/* CHATKORA v1.3.35 — Precise hero product caption positioning.
+   Uses the independent CSS translate property so existing transforms
+   (including the pouch's centering transform) remain intact.
+*/
+@media (max-width:680px){
+  .hero-product-label.label-sachet{
+    translate:-5px 10px;
+  }
+  .hero-product-label.label-pouch{
+    translate:-5px 30px;
+  }
+  .hero-product-label.label-jar{
+    translate:0 30px;
+  }
+}
+@media (min-width:681px){
+  .hero-product-label.label-sachet{
+    translate:-20px 5px;
+  }
+}
+
+
+/* CHATKORA v1.3.41 — 3D coverflow hero carousel.
+   Three products stay visible; the right preview advances into focus every 2 seconds.
+*/
+.hero-modern-family.hero-carousel{
+  position:absolute;
+  left:50%;
+  top:50%;
+  width:min(100%,620px);
+  height:430px;
+  padding:0;
+  margin:0;
+  display:block;
+  overflow:visible;
+  transform:translate(-50%,-50%);
+  perspective:1100px;
+  z-index:2;
+}
+.hero-carousel-product{
+  position:absolute;
+  left:50%;
+  bottom:104px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:44%;
+  height:calc(100% - 128px);
+  margin:0;
+  transform-origin:center 72%;
+  transition:transform 800ms cubic-bezier(.22,.72,.18,1), opacity 800ms ease, filter 800ms ease;
+  will-change:transform,opacity;
+}
+.hero-carousel-product .pack{width:100%;height:100%;}
+.hero-carousel-product::after{
+  content:"";position:absolute;left:13%;right:13%;height:17px;bottom:-20px;
+  border-radius:50%;background:radial-gradient(ellipse at center,rgba(0,25,12,.42) 0%,rgba(0,25,12,.22) 48%,transparent 76%);
+  filter:blur(5px);pointer-events:none;z-index:-1;
+}
+.hero-carousel-product .pack-photo{width:100%;height:100%;object-fit:contain;object-position:center center;}
+.hero-carousel-active{
+  z-index:3;
+  opacity:1;
+  transform:translateX(-50%) scale(1) rotateY(0deg);
+  filter:drop-shadow(0 22px 18px rgba(31,61,31,.27));
+}
+.hero-carousel-left{
+  z-index:2;
+  opacity:.78;
+  transform:translateX(-150%) scale(.62) rotateY(24deg);
+  filter:drop-shadow(0 14px 12px rgba(31,61,31,.18));
+}
+.hero-carousel-right{
+  z-index:2;
+  opacity:.78;
+  transform:translateX(50%) scale(.62) rotateY(-24deg);
+  filter:drop-shadow(0 14px 12px rgba(31,61,31,.18));
+}
+.hero-carousel-caption{
+  position:absolute;
+  z-index:6;
+  left:50%;
+  bottom:54px;
+  transform:translateX(-50%);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:3px;
+  color:#075d2a;
+  text-align:center;
+  white-space:nowrap;
+  text-shadow:0 1px 3px rgba(255,247,230,.85);
+  transition:opacity 250ms ease;
+}
+.hero-carousel-caption b{font:700 18px 'Poppins',sans-serif;color:#075d2a}
+.hero-carousel-caption span{font:700 11px 'Poppins',sans-serif;letter-spacing:.07em;color:#075d2a}
+@media(max-width:680px){
+  .hero-modern-family.hero-carousel{width:100%;height:390px;max-width:100%;top:49%;}
+  .hero-carousel-product{width:48%;height:calc(100% - 54px);bottom:27px;}
+  .hero-carousel-active{transform:translateX(-50%) scale(.88) rotateY(0deg);}
+  .hero-carousel-left{transform:translateX(-137%) scale(.54) rotateY(25deg);opacity:.7;}
+  .hero-carousel-right{transform:translateX(37%) scale(.54) rotateY(-25deg);opacity:.7;}
+  .hero-carousel-caption{bottom:68px;}
+}
+
+/* CHATKORA v1.3.44 — reduce desktop coverflow artwork to clear the hero topline. */
+@media (min-width:681px){
+  .hero-modern-family.hero-carousel{
+    height:430px;
+    top:50%;
+  }
+  .hero-carousel-product{
+    width:36%;
+    height:calc(100% - 188px);
+    bottom:112px;
+  }
+  .hero-carousel-active{
+    transform:translateX(-50%) scale(.92) rotateY(0deg);
+  }
+  .hero-carousel-left{
+    transform:translateX(-150%) scale(.56) rotateY(24deg);
+  }
+  .hero-carousel-right{
+    transform:translateX(50%) scale(.56) rotateY(-24deg);
+  }
+}
+
+/* CHATKORA v1.3.45 — richer hero showcase typography palette. */
+.hero-stage-topline span:first-child{
+  color:#FF8A00;
+  font-weight:700;
+  text-shadow:0 1px 0 rgba(255,247,230,.7);
+}
+.hero-stage-topline span:last-child{
+  color:#C9A44D;
+  font-weight:700;
+}
+.hero-carousel-caption b{
+  color:#075D2A;
+  text-shadow:0 1px 0 #FFF7E6, 0 2px 5px rgba(7,93,42,.14);
+}
+.hero-carousel-caption span{
+  color:#D96F00;
+  font-weight:800;
+  letter-spacing:.11em;
+  text-shadow:0 1px 0 #FFF7E6;
+}
+
+
+/* CHATKORA v1.3.46 — make hero showcase topline more prominent. */
+.hero-stage-topline{
+  top:22px;
+  left:30px;
+  right:30px;
+  align-items:center;
+  gap:18px;
+  font-size:clamp(12px,1.05vw,15px);
+  line-height:1.35;
+  letter-spacing:.14em;
+  font-weight:800;
+  text-shadow:0 2px 8px rgba(0,0,0,.28);
+}
+.hero-stage-topline span:first-child{
+  color:#FFF7E6;
+  font-size:inherit;
+  font-weight:800;
+  letter-spacing:.14em;
+  text-shadow:0 2px 8px rgba(0,0,0,.3),0 0 1px #C9A44D;
+}
+.hero-stage-topline span:last-child{
+  color:#F4D477;
+  font-size:clamp(13px,1.15vw,16px);
+  font-weight:900;
+  letter-spacing:.16em;
+  text-shadow:0 2px 8px rgba(0,0,0,.32);
+}
+@media(max-width:680px){
+  .hero-stage-topline{top:18px;left:16px;right:16px;font-size:10px;letter-spacing:.08em;gap:8px;}
+  .hero-stage-topline span:first-child{font-size:10px;letter-spacing:.08em;}
+  .hero-stage-topline span:last-child{font-size:11px;letter-spacing:.1em;}
+}
+
+/* CHATKORA v1.3.47 — improve hero flourish visibility. */
+.hero-stage-footer .stage-flourish{
+  color:#FFD45A;
+  font-size:19px;
+  font-weight:900;
+  text-shadow:0 0 5px rgba(255,212,90,.95),0 0 12px rgba(255,138,0,.58),0 1px 2px rgba(0,0,0,.38);
+  opacity:1;
+  filter:drop-shadow(0 0 3px rgba(255,247,230,.7));
+}
+@media(max-width:680px){
+  .hero-stage-footer .stage-flourish{font-size:15px;}
 }
