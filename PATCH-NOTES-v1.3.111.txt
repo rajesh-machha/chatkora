@@ -1,0 +1,11 @@
+CHATKORA v1.3.111 — Hero Showcase Heading Title Case
+
+Change:
+- Updated only the hero showcase footer headline from “One signature flavour.” to “One Signature Flavour.”
+- Preserved existing typography, styling, layout, adjacent copy, and all other occurrences of the phrase elsewhere on the site.
+
+File:
+- src/app/page.tsx
+
+Apply this patch on top of CHATKORA v1.3.110.
+Validation: exact source replacement and ZIP integrity checks only; Next.js build and browser visual testing have not been run.
