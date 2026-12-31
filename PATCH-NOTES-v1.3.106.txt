@@ -1,0 +1,17 @@
+CHATKORA Storefront — v1.3.106
+Hero Showcase CHATKORA® Colour Alignment
+
+Scope
+- Changes only the CHATKORA® text at the right side of the hero product showcase topline.
+- Aligns its colour and subtle text treatment with the EVERYDAY product-caption label (#D96F00).
+- Does not change the site header, footer, contact signature, policy-page branding, logo artwork, or any other CHATKORA wordmark.
+- Preserves the existing hero-showcase typography sizing, positioning, and responsive layout.
+
+Changed file
+- src/app/globals.css
+
+Apply on top of CHATKORA v1.3.105.
+Validation
+- Source-level selector scope inspected.
+- ZIP integrity verified after packaging.
+- Next.js build and browser visual regression testing have not been run.

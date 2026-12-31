@@ -1367,7 +1367,7 @@
 .policy-draft-notice{max-width:832px;margin:0 auto 24px;padding:15px 18px;display:flex;gap:12px;align-items:flex-start;background:#edf1e5;border-left:3px solid #a47c38;color:#536454;font-size:13px;line-height:1.6}.policy-draft-notice strong{white-space:nowrap;color:#245c38}
 .policy-content{max-width:900px;margin:0 auto;padding:10px 34px 90px}.policy-section{display:grid;grid-template-columns:48px 1fr;gap:18px;padding:30px 0;border-bottom:1px solid rgba(49,91,61,.13)}.policy-section-number{font-family:Georgia,serif;color:#b18a4a;font-size:18px;padding-top:4px}.policy-section h2{font-size:23px;line-height:1.3;color:#205b39;margin:0 0 13px;font-weight:600}.policy-section p,.policy-section li{font-size:15px;line-height:1.85;color:#68736a}.policy-section p{margin:0 0 12px}.policy-section p:last-child{margin-bottom:0}.policy-section ul{margin:10px 0 0;padding-left:21px}.policy-section li{padding:3px 0}.policy-contact{margin-top:48px;padding:34px;background:#f0efe3;border:1px solid rgba(49,91,61,.12)}.policy-contact .eyebrow{font-size:11px;letter-spacing:.16em;color:#a47c38;font-weight:700}.policy-contact h2{font-family:Georgia,serif;color:#205b39;font-size:34px;font-weight:500;margin:12px 0}.policy-contact p{color:#68736a;line-height:1.7}.policy-contact a{color:#205b39;font-weight:700;text-decoration:none}.policy-footer{max-width:1180px;margin:0 auto;padding:24px 34px 32px;border-top:1px solid rgba(49,91,61,.14);display:flex;align-items:center;justify-content:space-between;gap:20px;color:#778077;font-size:13px}.policy-footer>a{font-weight:800;letter-spacing:.08em;color:#205b39;text-decoration:none}.policy-footer nav{display:flex;gap:20px;flex-wrap:wrap}.policy-footer nav a{color:#68736a;text-decoration:none}.policy-footer nav a:hover,.policy-back:hover{color:#a47c38}
 @media(max-width:680px){.policy-header{padding:18px 20px}.policy-brand img{width:145px}.policy-hero{padding:54px 22px 30px}.policy-hero>p{font-size:16px}.policy-draft-notice{margin:0 22px 18px;display:block}.policy-draft-notice strong{display:block;margin-bottom:4px}.policy-content{padding:0 22px 60px}.policy-section{grid-template-columns:30px 1fr;gap:10px;padding:24px 0}.policy-section h2{font-size:20px}.policy-section p,.policy-section li{font-size:14px}.policy-contact{padding:25px 22px}.policy-footer{padding:22px;align-items:flex-start;flex-direction:column}.policy-footer nav{gap:15px}}
-.footer-policy-links{display:inline-flex;align-items:center;gap:8px}.footer-policy-links a{color:inherit;text-decoration:none}.footer-policy-links a:hover,.footer-policy-links a:focus-visible{color:#FF8A00}
+.footer-policy-links{display:inline-flex;align-items:center;gap:8px;margin-left:auto;text-align:right}.footer-policy-links a{color:inherit;text-decoration:none}.footer-policy-links a:hover,.footer-policy-links a:focus-visible{color:#FF8A00}
 
 /* v1.3.94 — CHATKORA editorial policy experience */
 .policy-page{background:#fbf8ef;color:#34443a;overflow:clip}
@@ -1428,3 +1428,28 @@
 [data-scroll-reveal='pending']{opacity:0;transform:translate3d(0,26px,0);transition:opacity 760ms cubic-bezier(.2,.7,.2,1),transform 760ms cubic-bezier(.2,.7,.2,1);transition-delay:var(--scroll-reveal-delay,0ms);will-change:opacity,transform}
 [data-scroll-revealed='true']{opacity:1;transform:translate3d(0,0,0)}
 @media(prefers-reduced-motion:reduce){[data-scroll-reveal='pending'],[data-scroll-revealed='true']{opacity:1;transform:none;transition:none;will-change:auto}}
+
+/* CHATKORA v1.3.108 — Match hero showcase CHATKORA® styling to the EVERYDAY caption. */
+.hero-modern-art .hero-stage-topline span:last-child{
+  color:#D96F00!important;
+  font-family:'Poppins',sans-serif!important;
+  font-size:11px!important;
+  font-weight:800!important;
+  letter-spacing:.11em!important;
+  line-height:1.35!important;
+  text-shadow:0 1px 0 #FFF7E6!important;
+  filter:none!important;
+  -webkit-text-stroke:0!important;
+}
+
+/* CHATKORA v1.3.109 — Slightly enlarge the hero showcase CHATKORA® wordmark. */
+.hero-modern-art .hero-stage-topline span:last-child{
+  font-size:clamp(14px,1.2vw,17px)!important;
+  line-height:1.2!important;
+}
+@media(max-width:680px){
+  .hero-modern-art .hero-stage-topline span:last-child{
+    font-size:12px!important;
+    line-height:1.2!important;
+  }
+}

@@ -1,0 +1,19 @@
+CHATKORA v1.3.107 — Hero Showcase Circular Line Removal
+
+Purpose
+Remove the visible circular/orbit line accents from the hero product showcase, matching the supplied screenshot feedback.
+
+Implementation
+- Hides the two decorative stage-ring elements inside the hero showcase.
+- Keeps the existing botanical background, soft radial glow, products, labels, layout and other showcase styling unchanged.
+- Scope is limited to the hero showcase; no other circular brand or decorative elements elsewhere on the site are affected.
+
+Files changed
+- src/app/globals.css
+
+Apply on top of CHATKORA v1.3.106. This is a patch only.
+
+Validation
+- Source selector inspected.
+- ZIP integrity verified after packaging.
+- Next.js build and browser visual regression tests have not been run.
