@@ -138,7 +138,7 @@
  background:linear-gradient(112deg,#fff9eb 0%,#fff7e6 47%,#f2edda 100%);
 }
 .hero-modern:before{content:"";position:absolute;left:-170px;top:-235px;width:470px;height:470px;border-radius:50%;background:radial-gradient(circle,#e8f0d6 0%,#edf1df 38%,transparent 70%);opacity:.8;pointer-events:none}
-.hero-modern:after{width:390px;height:390px;right:-230px;bottom:-260px;border:1px solid #d7c58c;opacity:.65}
+.hero-modern:after{display:none}
 .hero-modern-copy{padding:14px 0 10px;max-width:570px}
 .hero-kicker{display:flex;align-items:center;gap:10px;color:#876d2c;font:700 9px 'Poppins',sans-serif;letter-spacing:.16em}
 .kicker-dot{width:8px;height:8px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 5px #ff8a001c}
