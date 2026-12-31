@@ -1,5 +1,5 @@
 'use client';
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { ArrowRight, ArrowUpRight, Check, ChevronDown, Leaf, Menu, Minus, Plus, ShoppingBag, X, Truck, ShieldCheck, Sparkles, Utensils, PackageCheck } from 'lucide-react';
 
 type PackKind = 'jar'|'pouch'|'sachet'|'pack100'|'tub5';
@@ -21,13 +21,32 @@ function Pack({kind}:{kind:PackKind}) {
  return <div className={`pack pack-${kind}`}><img className="pack-photo" src={asset.src} alt={asset.alt}/></div>;
 }
 export default function Home(){
- const [cart,setCart]=useState<Record<string,number>>({}); const [cartOpen,setCartOpen]=useState(false); const [menuOpen,setMenuOpen]=useState(false); const [b2bOpen,setB2bOpen]=useState(false); const [sent,setSent]=useState(false);
+ const [cart,setCart]=useState<Record<string,number>>({}); const [cartOpen,setCartOpen]=useState(false); const [menuOpen,setMenuOpen]=useState(false); const [b2bOpen,setB2bOpen]=useState(false); const [sent,setSent]=useState(false); const [activeNav,setActiveNav]=useState('');
+ useEffect(()=>{
+  const sectionIds=['shop','story','experience','b2b'];
+  const updateActiveNav=()=>{
+   const marker=window.scrollY+150;
+   let current='';
+   for(const id of sectionIds){
+    const section=document.getElementById(id);
+    if(section && section.offsetTop<=marker) current=id;
+   }
+   setActiveNav(current);
+  };
+  updateActiveNav();
+  window.addEventListener('scroll',updateActiveNav,{passive:true});
+  window.addEventListener('resize',updateActiveNav);
+  return ()=>{
+   window.removeEventListener('scroll',updateActiveNav);
+   window.removeEventListener('resize',updateActiveNav);
+  };
+ },[]);
  const count=Object.values(cart).reduce((a,b)=>a+b,0); const total=useMemo(()=>products.reduce((s,p)=>s+(cart[p.id]||0)*p.price,0),[cart]);
  const add=(id:string)=>setCart(v=>({...v,[id]:(v[id]||0)+1})); const change=(id:string,delta:number)=>setCart(v=>({...v,[id]:Math.max(0,(v[id]||0)+delta)}));
- const scroll=(id:string)=>{document.getElementById(id)?.scrollIntoView({behavior:'smooth'});setMenuOpen(false)};
+ const scroll=(id:string)=>{setActiveNav(id);document.getElementById(id)?.scrollIntoView({behavior:'smooth'});setMenuOpen(false)};
  return <main>
   <div className="announcement"><span>Made for the moments that deserve more flavour.</span><a href="#b2b" onClick={e=>{e.preventDefault();scroll('b2b')}}>Food-service & bulk enquiries <ArrowUpRight size={13}/></a></div>
-  <header className="site-header"><button className="mobile-menu" aria-label="Open menu" onClick={()=>setMenuOpen(!menuOpen)}>{menuOpen?<X/>:<Menu/>}</button><a className="brand" href="#top" aria-label="CHATKORA home"><img src="/brand/chatkora-approved-logo-reference.png" alt="CHATKORA — Flavour That Brings Food Alive."/></a><nav className={menuOpen?'nav nav-open':'nav'}><a href="#shop" onClick={e=>{e.preventDefault();scroll('shop')}}>Shop</a><a href="#story" onClick={e=>{e.preventDefault();scroll('story')}}>Our Story</a><a href="#experience" onClick={e=>{e.preventDefault();scroll('experience')}}>The CHATKORA Experience</a><a href="#b2b" onClick={e=>{e.preventDefault();scroll('b2b')}}>For Business</a></nav><div className="header-actions"><button className="cart-button" onClick={()=>setCartOpen(true)}><ShoppingBag size={18}/><span>Bag</span><b>{count}</b></button></div></header>
+  <header className="site-header"><button className="mobile-menu" aria-label="Open menu" onClick={()=>setMenuOpen(!menuOpen)}>{menuOpen?<X/>:<Menu/>}</button><a className="brand" href="#top" aria-label="CHATKORA home"><img src="/brand/chatkora-approved-logo-reference.png" alt="CHATKORA — Flavour That Brings Food Alive."/></a><nav className={menuOpen?'nav nav-open':'nav'}><a className={activeNav==='shop'?'active':''} aria-current={activeNav==='shop'?'location':undefined} href="#shop" onClick={e=>{e.preventDefault();scroll('shop')}}>Shop</a><a className={activeNav==='story'?'active':''} aria-current={activeNav==='story'?'location':undefined} href="#story" onClick={e=>{e.preventDefault();scroll('story')}}>Our Story</a><a className={activeNav==='experience'?'active':''} aria-current={activeNav==='experience'?'location':undefined} href="#experience" onClick={e=>{e.preventDefault();scroll('experience')}}>The <span style={{color:"#4f8b45",fontWeight:700}}>CHATKORA</span> Experience</a><a className={activeNav==='b2b'?'active':''} aria-current={activeNav==='b2b'?'location':undefined} href="#b2b" onClick={e=>{e.preventDefault();scroll('b2b')}}>For Business</a></nav><div className="header-actions"><button className="cart-button" onClick={()=>setCartOpen(true)}><ShoppingBag size={18}/><span>Bag</span><b>{count}</b></button></div></header>
   <section className="hero hero-modern" id="top">
    <div className="hero-copy hero-modern-copy">
     <div className="hero-kicker"><span className="kicker-dot"/> THE SIGNATURE MINT CHUTNEY <span className="kicker-rule"/></div>

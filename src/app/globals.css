@@ -314,3 +314,437 @@
   .story-art{height:auto;min-height:0}
   .story-artwork{width:100%;height:auto;max-height:none;object-fit:contain}
 }
+
+/* CHATKORA v1.3.2 — Hero Product Showcase: Botanical Sage Gradient */
+.hero-modern-art{
+  background:
+    radial-gradient(ellipse 62% 58% at 50% 46%, rgba(244,248,222,.98) 0%, rgba(225,235,203,.96) 38%, rgba(190,213,159,.96) 70%, rgba(169,198,139,1) 100%),
+    linear-gradient(135deg,#a9c68b 0%,#d6e4bb 52%,#a9c68b 100%);
+  box-shadow:0 18px 42px rgba(39,72,35,.14);
+}
+.hero-modern-art:before{
+  background:
+    radial-gradient(ellipse at 50% 48%, rgba(255,250,224,.32) 0%, rgba(255,250,224,.10) 42%, transparent 72%),
+    linear-gradient(135deg,rgba(255,255,255,.18) 0%,transparent 48%,rgba(49,83,39,.06) 100%);
+}
+.hero-stage-glow{
+  width:500px;
+  height:500px;
+  background:radial-gradient(circle,rgba(255,250,225,.72) 0%,rgba(244,247,218,.42) 38%,rgba(207,226,174,.12) 62%,transparent 74%);
+}
+.stage-ring{
+  border-color:rgba(255,250,225,.58);
+}
+.stage-ring-two{
+  border-color:rgba(255,250,225,.46);
+  opacity:.72;
+}
+.hero-stage-topline{
+  color:#174c2b;
+  text-shadow:0 1px 0 rgba(255,255,255,.28);
+}
+.hero-modern-family .hero-product{
+  filter:drop-shadow(0 20px 18px rgba(31,61,31,.24));
+}
+.hero-product-label{
+  color:#174c2b;
+  text-shadow:0 1px 0 rgba(255,255,255,.42);
+}
+.hero-product-label span{
+  color:#42633e;
+}
+.hero-stage-footer{
+  color:#174c2b;
+  text-shadow:0 1px 0 rgba(255,255,255,.3);
+}
+.hero-stage-footer>span:not(.stage-flourish){
+  color:#42633e;
+}
+.stage-flourish{
+  color:#a77b2c;
+}
+.mint-leaf{
+  color:#477b3b;
+  opacity:.48;
+}
+
+
+/* CHATKORA v1.3.3 — Hero Product Showcase Typography Refinement */
+.hero-stage-topline{
+  color:#075D2A;
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:.13em;
+  text-shadow:0 1px 0 rgba(255,255,255,.42);
+}
+.hero-product-label{
+  color:#064B26;
+  text-shadow:0 1px 0 rgba(255,255,255,.55);
+}
+.hero-product-label b{
+  font-size:18px;
+  font-weight:700;
+  line-height:1.2;
+}
+.hero-product-label span{
+  color:#315B3D;
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:.11em;
+  line-height:1.35;
+}
+.hero-stage-footer{
+  color:#075D2A;
+  font-size:13px;
+  font-weight:600;
+  text-shadow:0 1px 0 rgba(255,255,255,.42);
+}
+.hero-stage-footer b{font-weight:700;}
+.hero-stage-footer>span:not(.stage-flourish){
+  color:#315B3D;
+  font-weight:600;
+}
+.stage-flourish{color:#A77B2C;}
+
+@media(max-width:900px){
+  .hero-stage-topline{font-size:10px;letter-spacing:.1em;}
+  .hero-product-label b{font-size:16px;}
+  .hero-product-label span{font-size:10px;}
+  .hero-stage-footer{font-size:12px;}
+}
+@media(max-width:680px){
+  .hero-stage-topline{font-size:7px;letter-spacing:.07em;}
+  .hero-product-label b{font-size:13px;}
+  .hero-product-label span{font-size:8px;letter-spacing:.08em;}
+  .hero-stage-footer{font-size:10px;gap:6px;}
+}
+
+
+/* CHATKORA v1.3.4 — Hero Showcase Decorative Accent Refinement */
+.hero-stage-footer .stage-flourish{
+  color:#C9A44D;
+  font-size:22px;
+  font-weight:700;
+  line-height:1;
+  text-shadow:0 1px 2px rgba(88,62,13,.28);
+}
+@media(max-width:680px){
+  .hero-stage-footer .stage-flourish{
+    font-size:16px;
+  }
+}
+
+/* v1.3.5 — bring 15 g sachet caption closer to its product */
+.hero-product-label.label-sachet{bottom:60px;}
+
+
+/* CHATKORA v1.3.7 — Mobile full-viewport hero product showcase
+   Extend the showcase to both viewport edges on mobile while retaining
+   the existing desktop/tablet layout and internal product composition.
+*/
+@media (max-width:680px){
+  .hero-modern-art{
+    width:100vw;
+    max-width:100vw;
+    margin-left:calc(50% - 50vw);
+    margin-right:calc(50% - 50vw);
+    border-radius:0;
+  }
+}
+
+/* Carry forward the approved v1.3.6 visual refinements */
+.hero-product-label.label-sachet{
+  transform:translateY(-24px);
+}
+.hero-stage-footer .stage-flourish{
+  color:#A6A878;
+  text-shadow:0 1px 1px rgba(70,82,45,.16);
+}
+
+
+/* CHATKORA v1.3.16 — Mobile product scale and caption readability
+   Give the two larger packs more visual presence and increase caption
+   typography for phone screens. Captions remain anchored to the stage's
+   existing label positions; no translate()/transform() is introduced.
+*/
+@media (max-width:680px){
+  .hero-modern-art{
+    min-height:470px;
+    padding-bottom:0;
+  }
+  .hero-modern-family{
+    height:365px;
+    padding:12px 5px 28px;
+    gap:0;
+  }
+  .hero-modern-family .hero-sachet{
+    width:72px;
+    height:190px;
+    margin-right:-4px;
+  }
+  .hero-modern-family .hero-pouch{
+    width:185px;
+    height:300px;
+  }
+  .hero-modern-family .hero-jar{
+    width:135px;
+    height:255px;
+    margin-left:-5px;
+  }
+  .hero-product-label{
+    bottom:54px;
+    gap:3px;
+  }
+  .hero-product-label b{
+    font-size:16px;
+    line-height:1.2;
+  }
+  .hero-product-label span{
+    font-size:9px;
+    line-height:1.35;
+    letter-spacing:.07em;
+  }
+  /* Retain the latest agreed mobile horizontal label positions. */
+  .label-sachet{left:calc(12% + 60px);}
+  .label-pouch{left:calc(49% + 20px);}
+  .label-jar{right:calc(8% + 70px);}
+  .hero-stage-topline{
+    font-size:8px;
+  }
+  .hero-stage-footer{
+    font-size:11px;
+    gap:7px;
+  }
+  .hero-stage-footer .stage-flourish{
+    font-size:16px;
+  }
+}
+
+
+/* CHATKORA v1.3.19 — Centre each mobile caption under its product
+   Keep the current proportional product scaling. Captions remain absolutely
+   positioned within the showcase, but each gets a width matching its product
+   column and a centre-aligned text block. No translate()/transform() used.
+*/
+@media (max-width:680px){
+  .hero-product-label{
+    position:absolute;
+    bottom:54px;
+    top:auto;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:flex-start;
+    width:auto;
+    text-align:center;
+    white-space:nowrap;
+  }
+  .hero-product-label.label-sachet{
+    left:0;
+    right:auto;
+    width:18vw;
+  }
+  .hero-product-label.label-pouch{
+    left:18vw;
+    right:auto;
+    width:46vw;
+  }
+  .hero-product-label.label-jar{
+    left:64vw;
+    right:auto;
+    width:33vw;
+  }
+}
+
+
+/* CHATKORA v1.3.23 — Restore approved mobile typography and retain v1.3.22 positions
+   Consolidated override: the v1.3.20 typography values are explicitly restored
+   here so later positioning patches cannot silently drop them.
+*/
+@media (max-width:680px){
+  /* Approved v1.3.20 mobile typography */
+  .hero-stage-topline,
+  .hero-stage-topline span{
+    font-size:12px;
+    line-height:1.35;
+    letter-spacing:.075em;
+    font-weight:700;
+  }
+  .hero-product-label b{
+    font-size:18px;
+    line-height:1.2;
+    font-weight:700;
+  }
+  .hero-product-label span{
+    font-size:11px;
+    line-height:1.35;
+    letter-spacing:.07em;
+    font-weight:700;
+  }
+  .hero-stage-footer{
+    font-size:14px;
+    line-height:1.35;
+    font-weight:600;
+  }
+  .hero-stage-footer b,
+  .hero-stage-footer>span:not(.stage-flourish){
+    font-size:14px;
+    line-height:1.35;
+  }
+  .hero-stage-footer .stage-flourish{
+    font-size:18px;
+  }
+
+  /* Retain cumulative v1.3.22 mobile caption positions */
+  .hero-product-label.label-sachet{
+    left:calc(4% + 20px);
+  }
+  .hero-product-label.label-pouch{
+    left:calc(27% + 100px);
+    top:calc(78% - 20px);
+  }
+  .hero-product-label.label-jar{
+    left:calc(69% - 40px);
+    right:auto;
+    top:calc(78% - 20px);
+  }
+}
+@media (min-width:681px){
+  /* Retain cumulative v1.3.22 desktop sachet position */
+  .hero-product-label.label-sachet{
+    left:calc(17% - 20px);
+  }
+}
+
+
+/* CHATKORA v1.3.24 — Mobile-only 1.3x product image enlargement
+   Starting from frozen v1.3.23. Desktop dimensions remain unchanged.
+   Each product wrapper's width and height are increased by exactly 1.3x
+   from the v1.3.23 mobile dimensions.
+*/
+@media (max-width:680px){
+  .hero-modern-art{
+    min-height:560px;
+  }
+  .hero-modern-family{
+    height:455px;
+  }
+  .hero-modern-family .hero-sachet{
+    width:93.6px;
+    height:247px;
+    margin-right:-4px;
+    flex:0 0 93.6px;
+  }
+  .hero-modern-family .hero-pouch{
+    width:240.5px;
+    height:390px;
+    flex:0 0 240.5px;
+  }
+  .hero-modern-family .hero-jar{
+    width:175.5px;
+    height:331.5px;
+    margin-left:-5px;
+    flex:0 0 175.5px;
+  }
+}
+
+
+/* CHATKORA v1.3.25 — Halve the visual spacing between mobile product images.
+   The flex row already has gap:0; the small negative side margins control
+   the spacing/overlap between adjacent product wrappers. Doubling their
+   magnitude brings the adjacent products closer while preserving sizes.
+*/
+@media (max-width:680px){
+  .hero-modern-family .hero-sachet{
+    margin-right:-8px;
+  }
+  .hero-modern-family .hero-jar{
+    margin-left:-10px;
+  }
+}
+
+
+/* CHATKORA v1.3.26 — Mobile-only product caption position refinements.
+   Adjustments are cumulative from the v1.3.25 positions:
+   15 g: +10px right; 200 g: -20px left; 250 g: +30px right.
+*/
+@media (max-width:680px){
+  .hero-product-label.label-sachet{
+    left:calc(4% + 30px);
+  }
+  .hero-product-label.label-pouch{
+    left:calc(27% + 80px);
+  }
+  .hero-product-label.label-jar{
+    left:calc(69% - 10px);
+  }
+}
+
+
+/* CHATKORA v1.3.27 — Mobile-only 15 g caption adjustment.
+   Cumulative from v1.3.26: 20px left and 10px upward.
+*/
+@media (max-width:680px){
+  .hero-product-label.label-sachet{
+    left:calc(4% + 10px);
+    bottom:64px;
+  }
+}
+
+
+/* CHATKORA v1.3.28 — Individual product image shadows.
+   Applies on desktop and mobile. Shadows follow the transparent product
+   silhouettes because the filter is applied to each product wrapper.
+*/
+.hero-modern-family .hero-sachet{
+  filter:
+    drop-shadow(0 10px 8px rgba(12,42,25,.22))
+    drop-shadow(0 3px 3px rgba(12,42,25,.14));
+}
+.hero-modern-family .hero-pouch{
+  filter:
+    drop-shadow(0 16px 13px rgba(12,42,25,.25))
+    drop-shadow(0 4px 5px rgba(12,42,25,.13));
+}
+.hero-modern-family .hero-jar{
+  filter:
+    drop-shadow(0 14px 11px rgba(12,42,25,.24))
+    drop-shadow(0 4px 4px rgba(12,42,25,.14));
+}
+
+
+/* CHATKORA v1.3.29 — Header navigation active-link state and color.
+   Applies to desktop and mobile navigation.
+*/
+.nav a{
+  color:#344b3b;
+  transition:color .2s ease, opacity .2s ease;
+}
+.nav a:hover,
+.nav a.active,
+.nav a[aria-current="location"]{
+  color:#075d2a;
+}
+.nav a.active,
+.nav a[aria-current="location"]{
+  font-weight:700;
+}
+.nav a.active::after,
+.nav a[aria-current="location"]::after{
+  content:"";
+  display:block;
+  height:2px;
+  margin-top:5px;
+  width:100%;
+  background:#6fbf3d;
+  border-radius:2px;
+}
+
+
+/* CHATKORA v1.3.30 — Restore original header-link hover colour.
+   Keep the active-section colour when idle; on pointer hover, restore the
+   original orange hover treatment already used by the site.
+*/
+.nav a:hover{
+  color:var(--orange);
+}
