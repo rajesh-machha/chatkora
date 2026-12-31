@@ -5,7 +5,7 @@ import { ArrowRight, ArrowUpRight, BookOpen, BriefcaseBusiness, Check, ChevronDo
 type PackKind = 'jar'|'pouch'|'sachet'|'pack100'|'tub5';
 type Product = { id: string; name: string; size: string; price: number; note: string; tag: string; kind: PackKind };
 const products: Product[] = [
-  { id:'jar', name:'Signature Mint Chutney', size:'250 g · Glass jar', price:249, note:'A premium table companion for everyday meals.', tag:'Coming Soon', kind:'jar' },
+  { id:'jar', name:'Signature Mint Chutney', size:'250 g · Glass jar', price:249, note:'A premium table companion for everyday meals.', tag:'Signature Jar', kind:'jar' },
   { id:'pouch', name:'Signature Mint Chutney', size:'200 g · Resealable pouch', price:179, note:'An easy, everyday format made for the fridge.', tag:'Everyday Favourite', kind:'pouch' },
   { id:'sachet', name:'Food-service sachets', size:'15 g · Single serve', price:0, note:'Convenient portions for restaurants and takeaway.', tag:'For Business', kind:'sachet' },
 ];
