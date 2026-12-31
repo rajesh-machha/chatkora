@@ -1,0 +1,27 @@
+CHATKORA Storefront — v1.3.118 Product Card Front/Back Image Preview Enhancement
+
+Baseline:
+- Built from the v1.3.117 source, which includes the v1.3.116 frozen benchmark footer correction and the Signature Jar label change.
+
+Changes:
+- Added front/back image thumbnails at the bottom-left of the 250 g Glass Jar, 200 g Retail Pouch, and 15 g Sachet product visuals.
+- Front image is selected by default for each product card.
+- Selecting a thumbnail changes that card's displayed product image independently.
+- Added a full-preview control at the top-right of each applicable product visual.
+- Full preview opens an on-page lightbox with product/side identification, Front/Back switching, and a visible close button.
+- Lightbox closes via the close button, clicking the backdrop, or pressing Escape.
+- Added the three supplied back-label WebP assets under public/products.
+
+Files:
+- src/app/page.tsx
+- public/products/chatkora-250g-glass-jar-back.webp
+- public/products/chatkora-200g-pouch-back.webp
+- public/products/chatkora-15g-sachet-back.webp
+
+Validation:
+- Source changes and asset paths inspected.
+- ZIP integrity checked.
+- No Next.js build or browser visual test performed in this environment.
+
+Apply:
+- Merge the listed files into the project. Preserve the existing front image assets and all other project files.
