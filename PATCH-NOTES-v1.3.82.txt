@@ -1,0 +1,14 @@
+CHATKORA v1.3.82 — Rollback of v1.3.81 Leaf Import Change
+
+Change:
+- Reverts the single Leaf named import added in v1.3.81.
+- No other source files or styling are changed.
+
+Important:
+- This rollback restores the prior import line exactly. The existing JSX reference to <Leaf> may still produce a runtime ReferenceError unless corrected separately.
+- This patch does not address the earlier three-leaf logo placement; it only rolls back the v1.3.81 import change as requested.
+
+Validation:
+- Confirmed the Leaf import was removed from the patch file.
+- ZIP integrity checked.
+- Build/browser testing not performed.

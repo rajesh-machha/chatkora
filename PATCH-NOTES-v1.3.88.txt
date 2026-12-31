@@ -1,0 +1,13 @@
+CHATKORA v1.3.88 – Contact Form Button Title Case
+
+Change:
+- Updated the contact form submit button label from “Send enquiry” to “Send Enquiry”.
+
+Scope:
+- Only src/app/page.tsx is included.
+- No CSS, layout, validation, form behaviour, footer, branding, or other copy was changed.
+
+Validation:
+- Confirmed the target button label occurs exactly once in the source and was updated.
+- ZIP integrity checked after packaging.
+- Next.js build and browser visual testing have not been run.

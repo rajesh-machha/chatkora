@@ -1,0 +1,12 @@
+CHATKORA v1.3.84 – Client-Side Runtime Error Fix
+
+Baseline: v1.3.83 source state (app(20261231-170436).zip plus v1.3.83 footer brand asset correction patch).
+
+Change:
+- Added the missing Leaf named import from lucide-react, required by the existing hero-highlight JSX.
+- No JSX placement, footer layout, social icon, image asset, CSS, or other component changes.
+
+Validation:
+- Source import/reference consistency checked.
+- ZIP integrity checked after packaging.
+- Next.js build/browser testing not run in this environment.

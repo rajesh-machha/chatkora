@@ -1,21 +1,16 @@
-CHATKORA Storefront — v1.3.62
-Mobile Experience Card Product Visibility Fix
+CHATKORA v1.3.87 — Contact Form Typography Restoration & Privacy Note Refinement
 
-Issue
-On mobile, the three experience-card backgrounds used background-size: cover inside a 230px-tall card. The square background images were vertically cropped from the centre, cutting off the upper portions of the product packs.
+Baseline: User-uploaded source archive README.zip (source tree includes src/app/page.tsx and src/app/globals.css).
 
-Change
-- Increased mobile experience-card height to 320px.
-- Set the background image to 100% auto and aligned it to center top.
-- Preserved the desktop card dimensions and background behaviour.
-- Preserved card copy, typography, colour treatment, links and all other page behaviour.
+Changes in src/app/globals.css:
+- Contact form labels: 16px.
+- Input, select and textarea text: 16px.
+- Input and textarea placeholder text: 15px.
+- Submit button text: 16px.
+- “We’ll use these details only to respond to your enquiry.”: 14px, line-height 1.55.
+- Existing required-field note remains 12px.
 
-Files
-- src/app/globals.css — complete stylesheet, with a final mobile-only override.
-- src/app/page.tsx — unchanged, included for a self-contained patch.
+No JSX, form validation, field names, layout structure, footer, branding, or other sections were changed.
 
-Apply
-Extract this patch over the project root, allowing src/app/globals.css to replace the existing file. page.tsx is unchanged.
-
-Validation
-Source-level CSS inspected. Build and device/browser visual testing have not been run in this environment.
+Apply by replacing src/app/globals.css with the file in this patch.
+Validation: source-level review and ZIP integrity check. Next.js build and browser visual regression tests were not run.

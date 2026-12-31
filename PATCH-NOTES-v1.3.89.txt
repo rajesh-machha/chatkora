@@ -1,0 +1,15 @@
+CHATKORA v1.3.89 — Contact Brand Icon Consistency
+
+Change:
+- Updated the contact-section brand signature to reuse the exact same
+  /brand/chatkora-three-leaf-clean.webp asset already used by the footer.
+- Preserved the existing contact icon container, dimensions, alignment,
+  wordmark, tagline, and all surrounding layout.
+
+Scope:
+- src/app/page.tsx only.
+- No CSS, form, footer, navigation, or business-logic changes.
+
+Apply this patch over the current v1.3.88 source.
+Validation performed: source assertion and ZIP integrity check.
+Next.js build/browser visual testing not run (node_modules absent).

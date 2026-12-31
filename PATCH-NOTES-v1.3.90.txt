@@ -1,0 +1,11 @@
+CHATKORA v1.3.90 – Footer Header-Brand Parity
+
+- Replaced the footer's standalone three-leaf-and-text lockup with the same approved brand image used by the top header: /brand/chatkora-approved-logo-reference.png.
+- Matched the footer image sizing to the header brand image sizing at desktop and mobile breakpoints.
+- Preserved footer columns, links, contact email, social icon markup, and other page sections.
+
+Files:
+- src/app/page.tsx
+- src/app/globals.css
+
+Validation: source replacement assertions passed; ZIP integrity should be checked after packaging. Next.js build/browser tests not run in this environment.

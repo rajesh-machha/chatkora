@@ -1,0 +1,8 @@
+CHATKORA v1.3.86 – Rollback Header & Footer Brand Consistency
+
+Apply:
+1. Replace src/app/page.tsx with the supplied page.tsx.
+2. Replace src/app/globals.css with the supplied globals.css.
+3. Delete public/brand/chatkora-three-leaf-lockup.webp if it was added by v1.3.85 and is not referenced elsewhere.
+
+These two source files are restored from the exact source ZIP uploaded immediately before v1.3.85 (app(20261231-171552).zip). This rolls back the v1.3.85 header/footer brand changes while retaining the pre-v1.3.85 state, including earlier footer changes already present in that source.

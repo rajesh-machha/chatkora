@@ -1189,7 +1189,7 @@
 .contact-panel{background:#fffefa;border:1px solid #e5e7dc;padding:clamp(22px,3vw,38px);box-shadow:0 16px 42px #1735260b}
 .contact-panel-heading{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:24px;padding-bottom:17px;border-bottom:1px solid var(--line)}
 .contact-panel-heading h3{font-family:'Playfair Display',serif;font-size:29px;font-weight:500;color:var(--deep);margin:8px 0 0}
-.contact-required{font-size:9px;color:#7b8377}
+.contact-required{font-size:12px;font-weight:500;line-height:1.4;letter-spacing:.01em;color:#7b8377}
 .contact-form{display:flex;flex-direction:column;gap:16px}
 .contact-form-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
 .contact-form label{display:flex;flex-direction:column;gap:7px;font-family:'Poppins',sans-serif;font-size:10px;font-weight:600;color:#435849}
@@ -1269,7 +1269,47 @@
   font-weight:400;
 }
 
-/* CHATKORA v1.3.69 — Match hero showcase headline styling to “Three ways to enjoy.” */
+
+/* CHATKORA v1.3.70 — B2B section CTA title case and soft mint image halo. */
+.b2b-pack-stack::before{
+  content:"";
+  position:absolute;
+  left:50%;
+  top:50%;
+  width: min(340px, 92%);
+  aspect-ratio:1;
+  border-radius:50%;
+  transform:translate(-50%,-50%);
+  background:radial-gradient(circle, rgba(190,225,151,.62) 0%, rgba(155,205,125,.38) 34%, rgba(117,177,104,.16) 56%, rgba(117,177,104,0) 74%);
+  pointer-events:none;
+  z-index:0;
+}
+.b2b-pack-stack .b2b-real-pack{z-index:1}
+.b2b-pack-stack .b2b-callout{z-index:2}
+
+
+/* CHATKORA v1.3.71 — centre the two B2B product images as a group on mobile only. */
+@media (max-width:680px){
+  .b2b-section .b2b-pack-stack{
+    width:100%;
+    margin-left:auto;
+    margin-right:auto;
+  }
+  .b2b-section .b2b-pack-stack > .b2b-real-pack:not(.second){
+    left:calc(50% - 100px);
+  }
+  .b2b-section .b2b-pack-stack > .b2b-real-pack.second{
+    left:calc(50% + 5px);
+  }
+}
+
+/* CHATKORA v1.3.72 — separate the B2B circular callout from product imagery on mobile */
+@media (max-width:680px){
+  .b2b-pack-stack{height:340px;}
+  .b2b-callout{top:auto;right:calc(50% - 44px);bottom:0;width:88px;height:88px;}
+}
+
+/* CHATKORA v1.3.73 — Restore v1.3.69 hero headline styling after B2B patch regression. */
 .hero-stage-topline span:first-child{
   color:#315B3D !important;
   font-family:'Poppins',sans-serif;
@@ -1277,4 +1317,43 @@
   text-shadow:0 1px 0 rgba(255,255,255,.42) !important;
   filter:none !important;
   -webkit-text-stroke:0;
+}
+
+/* CHATKORA v1.3.79 — Use the approved three-leaf brand mark in the contact signature. */
+.contact-detail-mark img{
+  display:block;
+  width:27px;
+  height:23px;
+  object-fit:contain;
+}
+
+
+/* CHATKORA v1.3.80 — Footer brand lockup and social icon refinement. */
+.footer-brand-lockup{display:flex;align-items:center;min-height:80px}
+.footer-brand-lockup img{width:92px;height:92px;object-fit:contain;mix-blend-mode:multiply}
+.footer-socials{display:flex;align-items:center;gap:13px;margin-top:4px;color:var(--green)}
+.footer-socials span{display:inline-flex;align-items:center;justify-content:center;color:var(--green);line-height:1}
+.footer-socials .footer-x-icon{font-family:Arial,sans-serif;font-size:19px;font-weight:600}
+@media(max-width:680px){.footer-brand-lockup img{width:76px;height:76px}.footer-socials{gap:15px}}
+
+
+/* CHATKORA v1.3.87 — Restore contact form typography and improve privacy note readability. */
+.contact-form label{
+  font-size:16px;
+}
+.contact-form input,
+.contact-form select,
+.contact-form textarea{
+  font-size:16px;
+}
+.contact-form input::placeholder,
+.contact-form textarea::placeholder{
+  font-size:15px;
+}
+.contact-form-actions>small{
+  font-size:14px;
+  line-height:1.55;
+}
+.contact-form-actions .button{
+  font-size:16px;
 }
