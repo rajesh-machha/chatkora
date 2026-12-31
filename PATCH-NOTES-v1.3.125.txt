@@ -1,0 +1,22 @@
+CHATKORA v1.3.125 — Mobile Horizontal Overflow Fix
+
+Baseline: public(3).zip, carrying forward the accepted v1.3.123 CSS/product-card changes and v1.3.124 experience-service image replacement.
+
+Changed file:
+- src/app/globals.css
+
+Changes:
+- Replaced the mobile hero showcase's 100vw breakout sizing with a parent-relative full-bleed calculation, preserving its edge-to-edge appearance while avoiding viewport-width rounding overflow.
+- Allowed the mobile hero headline's inline phrase to wrap on narrow screens.
+- Added mobile-only horizontal overflow clipping at the document root as a containment guard for decorative and transformed descendants.
+- Added min-width safeguards to the modern hero grid and its key children.
+
+Scope:
+- Mobile breakpoint only (max-width: 680px).
+- Desktop and tablet styling unchanged.
+- No JSX, product content, imagery, functionality, or other assets changed.
+
+Validation:
+- Reviewed the mobile overflow-sensitive rules and confirmed the patch is limited to the mobile breakpoint.
+- ZIP integrity checked.
+- A full Next.js build and live-device/browser visual regression test were not run in this environment.

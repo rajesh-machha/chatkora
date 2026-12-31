@@ -1458,3 +1458,34 @@
 .footer-phone-row{display:inline-flex;align-items:center;gap:7px;line-height:1.55}
 .footer-phone-row .footer-whatsapp-link{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;line-height:1}
 .footer-phone-row .footer-whatsapp-link svg{display:block;width:1em;height:1em;flex:0 0 1em}
+
+/* CHATKORA v1.3.125 — Mobile horizontal overflow containment.
+   Keep the hero showcase full-bleed without relying on 100vw breakout
+   margins, allow the mobile hero headline to wrap on narrow devices, and
+   prevent decorative/transformed descendants from creating page scrolling.
+   Desktop and tablet layouts are unchanged.
+*/
+@media (max-width:680px){
+  html,
+  body{
+    max-width:100%;
+    overflow-x:clip;
+  }
+  .hero.hero-modern{
+    min-width:0;
+  }
+  .hero-modern-copy,
+  .hero-modern-art{
+    min-width:0;
+  }
+  .hero-modern-art{
+    width:calc(100% + 10vw);
+    max-width:calc(100% + 10vw);
+    margin-left:-5vw;
+    margin-right:-5vw;
+  }
+  .hero-headline-first{
+    white-space:normal;
+    flex-wrap:wrap;
+  }
+}
