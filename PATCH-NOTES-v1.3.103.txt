@@ -1,0 +1,23 @@
+CHATKORA v1.3.103 — One-Time Scroll Reveal Animation
+
+Purpose
+Add a subtle viewport-triggered reveal effect to storefront content as visitors scroll vertically, using the user's confirmed Option A: reveal once and remain visible.
+
+Implementation
+- Uses IntersectionObserver rather than continuous scroll-event calculations.
+- Selected section content, product cards, experience cards, business content, contact content and footer groups fade in while moving upward by 26px.
+- Reveal transition duration: 760ms with a smooth ease-out curve.
+- Sibling elements receive a restrained stagger of up to 360ms.
+- Each element is unobserved immediately after its first reveal, so it does not replay on subsequent scrolling.
+- Hero presentation and existing hero carousel are left unchanged.
+- Reduced-motion preference disables the animation and leaves content visible.
+- If IntersectionObserver is unavailable, content is left visible.
+
+Files changed
+- src/app/page.tsx
+- src/app/globals.css
+
+Apply on top of CHATKORA v1.3.102. This is a patch only; no other files are included.
+
+Validation
+Source-level implementation inspected. Build and browser visual regression tests have not been run in this environment.

@@ -1,0 +1,12 @@
+CHATKORA v1.3.102 – Connect Footer Phone Number
+
+Change:
+- Added +91 9867565124 beneath the existing customer-care email in the footer Connect section.
+- Made the phone number a clickable telephone link (tel:+919867565124) for mobile and supported desktop devices.
+
+Scope:
+- Changed file: src/app/page.tsx
+- No other footer columns, social links, branding, policy links, or styles changed.
+
+Apply this patch on top of CHATKORA v1.3.101.
+Validation: source replacement count verified; ZIP integrity checked. Next.js build and browser visual regression testing were not run.

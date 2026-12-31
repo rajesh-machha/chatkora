@@ -1,0 +1,19 @@
+CHATKORA v1.3.105 – Footer Contact & Bottom-Bar Visibility Restoration
+
+Base: v1.3.104 working source
+
+Changes:
+1. Restored the Connect phone number in the main footer:
+   +91 9867565124
+   Uses a tel:+919867565124 link for mobile calling.
+2. Removed footer-bottom spans from the scroll-reveal observer. The copyright text,
+   Privacy, Terms, Shipping & Returns, and storefront concept label now remain
+   visible without waiting for an observer callback.
+3. Kept scroll reveal enabled for the footer's main content columns.
+
+Changed file:
+- src/app/page.tsx
+
+No policy wording, branding, colours, footer layout, or other page content changed.
+Validation: source assertions and ZIP integrity checked. Next.js build and browser
+visual regression tests have not been run.
