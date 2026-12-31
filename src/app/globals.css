@@ -1087,3 +1087,73 @@
 @media(max-width:680px){
   .hero-stage-footer .stage-flourish{font-size:15px;}
 }
+
+
+/* CHATKORA v1.3.48 — crisp hero showcase typography; remove haze from headline text. */
+.hero-stage-topline{
+  text-shadow:none !important;
+  filter:none !important;
+}
+.hero-stage-topline span:first-child{
+  color:#FFF7E6 !important;
+  text-shadow:none !important;
+  filter:none !important;
+  -webkit-text-stroke:0;
+}
+.hero-stage-topline span:last-child{
+  color:#F4D477 !important;
+  text-shadow:none !important;
+  filter:none !important;
+  -webkit-text-stroke:0;
+}
+
+
+/* CHATKORA v1.3.49 — add consistent icons to the four existing navigation items. */
+.nav .nav-link{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  white-space:nowrap;
+  color:inherit;
+  transition:color .2s ease;
+}
+.nav .nav-icon{
+  width:17px;
+  height:17px;
+  flex:0 0 17px;
+  stroke-width:1.9;
+  color:var(--green);
+  transition:color .2s ease,transform .2s ease;
+}
+.nav .nav-link:hover,
+.nav .nav-link.active{color:var(--orange);}
+.nav .nav-link:hover .nav-icon,
+.nav .nav-link.active .nav-icon{
+  color:var(--orange);
+  transform:translateY(-1px);
+}
+.nav .nav-brand-word{color:#4f8b45;font-weight:700;}
+@media(max-width:680px){
+  .nav{gap:18px;}
+  .nav .nav-link{gap:12px;font-size:18px;line-height:1.35;}
+  .nav .nav-icon{width:19px;height:19px;flex-basis:19px;}
+}
+
+/* CHATKORA v1.3.50 — prevent navigation label movement on hover/selection.
+   Keep the active state colour-only: no font-weight, underline, or icon transform
+   changes that can alter the link's measured layout or visual position. */
+.nav a.nav-link,
+.nav a.nav-link:hover,
+.nav a.nav-link.active,
+.nav a.nav-link[aria-current="location"]{
+  font-weight:600;
+}
+.nav a.nav-link.active::after,
+.nav a.nav-link[aria-current="location"]::after{
+  content:none;
+  display:none;
+}
+.nav .nav-link:hover .nav-icon,
+.nav .nav-link.active .nav-icon{
+  transform:none;
+}
