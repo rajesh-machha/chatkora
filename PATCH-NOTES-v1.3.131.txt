@@ -1,0 +1,11 @@
+CHATKORA v1.3.131 — Footer WhatsApp Icon 1.5x
+
+Change:
+- Increased the WhatsApp SVG icon in the footer phone row from 1em to 1.5em.
+- Kept the existing inline-flex alignment and WhatsApp link behaviour.
+- No other footer elements or page layouts changed.
+
+Modified file:
+- src/app/globals.css
+
+Apply this patch on top of CHATKORA v1.3.130.
