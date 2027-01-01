@@ -1575,3 +1575,8 @@
     text-align:left;
   }
 }
+/* CHATKORA v1.3.141 — remove the decorative quarter-circle from hero sections. */
+.hero:after,
+.hero-modern:after{
+  display:none !important;
+}
