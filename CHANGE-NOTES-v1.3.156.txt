@@ -1,0 +1,19 @@
+CHATKORA v1.3.156 – Focused JavaScript rendering optimization
+
+Baseline: v1.3.155 (which carries forward v1.3.154 local fonts and v1.3.153 branded scrollbar styling). Frozen v1.3.152 remains untouched.
+
+Change:
+- Extracted the hero product carousel into an isolated HeroCarousel component with local state.
+- Carousel slide updates no longer trigger a render of the entire Home page component every two seconds.
+- Carousel rotation pauses while the document is hidden and resumes when visible.
+- Automatic rotation is disabled when the visitor requests reduced motion.
+- Existing product order, 2-second rotation interval, caption, visual class names, and accessibility labels are retained.
+
+Scope:
+- Complete changed file: src/app/page.tsx
+- No CSS, image, font, product, cart, footer, policy, WhatsApp, or scrollbar changes.
+
+Validation:
+- Source-level structural checks performed.
+- Production build and browser/Lighthouse validation not performed because dependencies are not installed in this workspace.
+- Lighthouse report supplied by user was captured against localhost:3000 and includes development-runtime/webpack diagnostics; use a production build for meaningful before/after TBT comparison.

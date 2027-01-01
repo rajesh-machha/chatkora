@@ -20,8 +20,41 @@ function Pack({kind,src:overrideSrc,alt:overrideAlt}:{kind:PackKind;src?:string;
  const asset=assets[kind];
  return <div className={`pack pack-${kind}`}><img className="pack-photo" src={overrideSrc||asset.src} alt={overrideAlt||asset.alt}/></div>;
 }
+function HeroCarousel(){
+ const [heroSlide,setHeroSlide]=useState(0);
+ useEffect(()=>{
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  let rotationId:number|undefined;
+  const start=()=>{
+   if(rotationId!==undefined) return;
+   rotationId=window.setInterval(()=>setHeroSlide(currentSlide=>(currentSlide+1)%3),2000);
+  };
+  const stop=()=>{
+   if(rotationId!==undefined){window.clearInterval(rotationId);rotationId=undefined;}
+  };
+  const updateVisibility=()=>document.hidden?stop():start();
+  updateVisibility();
+  document.addEventListener('visibilitychange',updateVisibility);
+  return ()=>{stop();document.removeEventListener('visibilitychange',updateVisibility);};
+ },[]);
+ return <>
+  <div className="hero-product-family hero-modern-family hero-carousel" aria-roledescription="carousel" aria-label="CHATKORA product formats">
+   {(['sachet','pouch','jar'] as const).map((kind,index)=>{
+    const position=(index-heroSlide+3)%3;
+    const slot=position===0?'active':position===1?'right':'left';
+    return <div className={`hero-product hero-carousel-product hero-carousel-${slot}`} key={kind} aria-hidden={position!==0}>
+     <Pack kind={kind}/>
+    </div>;
+   })}
+  </div>
+  <div className="hero-carousel-caption" aria-live="polite">
+   {heroSlide===0?<><b>15 g</b><span>ON-THE-GO</span></>:heroSlide===1?<><b>200 g</b><span>EVERYDAY</span></>:<><b>250 g</b><span>SIGNATURE JAR</span></>}
+  </div>
+ </>;
+}
+
 export default function Home(){
- const [cart,setCart]=useState<Record<string,number>>({}); const [cartOpen,setCartOpen]=useState(false); const [menuOpen,setMenuOpen]=useState(false); const [activeNav,setActiveNav]=useState(''); const [heroSlide,setHeroSlide]=useState(0); const [contactSent,setContactSent]=useState(false);
+ const [cart,setCart]=useState<Record<string,number>>({}); const [cartOpen,setCartOpen]=useState(false); const [menuOpen,setMenuOpen]=useState(false); const [activeNav,setActiveNav]=useState(''); const [contactSent,setContactSent]=useState(false);
  const [productSides,setProductSides]=useState<Record<string,'front'|'back'>>({jar:'front',pouch:'front',sachet:'front'});
  const [imagePreview,setImagePreview]=useState<{product:Product;side:'front'|'back'}|null>(null);
  const backImages:Record<string,string>={jar:'/products/chatkora-250g-glass-jar-back.webp',pouch:'/products/chatkora-200g-pouch-back.webp',sachet:'/products/chatkora-15g-sachet-back.webp'};
@@ -88,12 +121,6 @@ export default function Home(){
   targets.forEach(target=>observer.observe(target));
   return ()=>observer.disconnect();
  },[]);
- useEffect(()=>{
-  const rotationId=window.setInterval(()=>{
-   setHeroSlide(currentSlide=>(currentSlide+1)%3);
-  },2000);
-  return ()=>window.clearInterval(rotationId);
- },[]);
  const count=Object.values(cart).reduce((a,b)=>a+b,0); const total=useMemo(()=>products.reduce((s,p)=>s+(cart[p.id]||0)*p.price,0),[cart]);
  const add=(id:string)=>setCart(v=>({...v,[id]:(v[id]||0)+1})); const change=(id:string,delta:number)=>setCart(v=>({...v,[id]:Math.max(0,(v[id]||0)+delta)}));
  const scroll=(id:string)=>{setActiveNav(id);document.getElementById(id)?.scrollIntoView({behavior:'smooth'});setMenuOpen(false)};
@@ -111,18 +138,7 @@ export default function Home(){
    <div className="hero-art hero-modern-art">
     <div className="hero-stage-glow"/><div className="stage-ring stage-ring-one"/><div className="stage-ring stage-ring-two"/>
     <div className="hero-stage-topline"><span>MEET YOUR NEW TABLE FAVOURITE</span><span>CHATKORA®</span></div>
-    <div className="hero-product-family hero-modern-family hero-carousel" aria-roledescription="carousel" aria-label="CHATKORA product formats">
-     {(['sachet','pouch','jar'] as const).map((kind,index)=>{
-      const position=(index-heroSlide+3)%3;
-      const slot=position===0?'active':position===1?'right':'left';
-      return <div className={`hero-product hero-carousel-product hero-carousel-${slot}`} key={kind} aria-hidden={position!==0}>
-       <Pack kind={kind}/>
-      </div>;
-     })}
-    </div>
-    <div className="hero-carousel-caption" aria-live="polite">
-     {heroSlide===0?<><b>15 g</b><span>ON-THE-GO</span></>:heroSlide===1?<><b>200 g</b><span>EVERYDAY</span></>:<><b>250 g</b><span>SIGNATURE JAR</span></>}
-    </div>
+    <HeroCarousel/>
 
     <div className="hero-stage-footer"><span className="stage-flourish">✳</span><b>One Signature Flavour.</b><span>Three ways to enjoy.</span><span className="stage-flourish">✳</span></div>
    </div>

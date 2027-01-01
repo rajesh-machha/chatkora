@@ -1,8 +1,0 @@
-CHATKORA v1.3.91 – Footer Brand Logo Size Refinement
-
-Changed only the footer brand image dimensions:
-- Desktop/tablet: 92px × 92px (previously 58px × 58px)
-- Mobile: 76px × 76px (previously 44px × 44px)
-
-The image asset, footer markup, navigation columns, social icons, email, and all other styles are unchanged.
-Apply src/app/globals.css from this patch over the current v1.3.90 source.

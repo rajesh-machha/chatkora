@@ -1,0 +1,18 @@
+CHATKORA v1.3.155 – Phase 1 Image Optimization
+
+Baseline: v1.3.154 (self-hosted local fonts), derived from the supplied app(20270101-113737).zip source.
+
+Scope:
+- Optimized the hero leaf artwork, story artwork and product front/back images using WebP re-encoding and sensible maximum dimensions.
+- Kept all original asset filenames and paths so existing references and product front/back switching remain unchanged.
+- No JSX, CSS, routing, component, interaction, brand-logo or font changes.
+- The approved logo reference PNG was intentionally not modified.
+
+Deployment:
+- Copy the included public/ files into the matching public/ paths, overwriting the corresponding originals.
+- Keep all other project files unchanged.
+
+Validation:
+- Confirmed each optimized asset is a valid WebP file and retains its original path/extension.
+- Source references remain unchanged.
+- No production build, browser visual comparison, or Lighthouse retest has been performed in this environment.
