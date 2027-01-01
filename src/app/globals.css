@@ -1457,7 +1457,7 @@
 /* CHATKORA v1.3.115 — restore complete stylesheet and align WhatsApp icon to phone text. */
 .footer-phone-row{display:inline-flex;align-items:center;gap:7px;line-height:1.55}
 .footer-phone-row .footer-whatsapp-link{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;line-height:1}
-.footer-phone-row .footer-whatsapp-link svg{display:block;width:1em;height:1em;flex:0 0 1em}
+.footer-phone-row .footer-whatsapp-link svg{display:block;width:1.3em;height:1.3em;flex:0 0 1.3em}
 /* v1.3.136 — apply standard WhatsApp brand green to the footer icon. */
 .footer-phone-row .footer-whatsapp-link svg{fill:#25D366;color:#25D366}
 
@@ -1559,4 +1559,19 @@
   .shop-section .product-visual{height:238px;flex-basis:238px}
   .shop-section .product-image-thumbnails{left:8px;bottom:8px;gap:6px}
   .shop-section .product-thumbnail{flex-basis:45px;width:45px;height:59px}
+}
+
+
+/* CHATKORA v1.3.140 — consolidated mobile footer alignment and WhatsApp icon sizing. */
+@media (max-width:680px){
+  .footer-bottom{
+    justify-content:flex-start;
+    align-items:flex-start;
+    text-align:left;
+  }
+  .footer-bottom > *{
+    flex:0 0 100%;
+    width:100%;
+    text-align:left;
+  }
 }
