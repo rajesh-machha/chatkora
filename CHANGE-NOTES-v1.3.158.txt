@@ -1,0 +1,21 @@
+CHATKORA v1.3.158 – Font Loading Refinement
+
+Baseline: v1.3.157
+
+Scope:
+- Preload only three local WOFF2 fonts used in the initial viewport: Lato Regular, Playfair Display Variable (normal), and Poppins Semibold.
+- Keep all existing @font-face declarations and font-display: swap unchanged.
+- Keep all font files, family names, weights, typography rules, and visual styling unchanged.
+- No Google Fonts requests introduced.
+
+Reasoning:
+The production Lighthouse report shows the local font files in the critical request chain. Prioritizing only the three initial-viewport font files avoids preloading every weight and style, which could compete with the hero and product imagery for bandwidth.
+
+Validation performed:
+- Confirmed each preloaded WOFF2 file exists in the v1.3.157 baseline.
+- Confirmed existing @font-face declarations use font-display: swap.
+- Confirmed no CSS/font asset changes were made.
+- Production build and browser/Lighthouse validation not performed in this package preparation.
+
+Deployment:
+Replace src/app/layout.tsx at the same path. No other files need replacement.
