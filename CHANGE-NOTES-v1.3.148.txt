@@ -1,0 +1,16 @@
+CHATKORA v1.3.148 — Product Thumbnail Design Restoration
+
+Root cause:
+- An inline mobile <style> block was overriding thumbnail dimensions to 27x31px with !important.
+- Thumbnail controls were styled inline, preventing the intended Clean Studio design from being applied consistently.
+
+Changes:
+- Removed the mobile override.
+- Replaced inline thumbnail styles with semantic classes.
+- Restored Clean Studio surfaces, 75% translucent ivory backgrounds, selected deep-green border, unselected cool-grey border, subtle shadows, FRONT/BACK labels, and proportional image fitting.
+- Responsive sizes for desktop, tablet, and mobile.
+- Front/back selection and large-image preview interactions remain intact.
+
+Complete files:
+- src/app/page.tsx
+- src/app/globals.css

@@ -1,0 +1,18 @@
+CHATKORA v1.3.150 — Mobile Product Badge / Preview-Button Collision Fix
+
+Issue observed:
+The “Everyday Favourite” product badge at the top of the mobile product visual extends into the space occupied by the circular full-image preview button. This makes the badge text appear clipped or overlapped.
+
+Change:
+- Constrain the badge to the left-side area of the mobile product visual.
+- Reserve a 52px right-side clearance for the full-image preview button.
+- Reduce mobile badge typography and padding slightly so the full label remains legible within the available width.
+- Keep the preview button position, thumbnail controls, front/back switching, product imagery, and desktop styling unchanged.
+
+Files included as complete files:
+- src/app/page.tsx (unchanged; included for complete-file delivery)
+- src/app/globals.css (includes the mobile badge spacing correction)
+
+Validation:
+- Source-level inspection only.
+- No production build or live browser validation performed.
