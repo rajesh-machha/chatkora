@@ -1811,3 +1811,19 @@ body,
 *::-webkit-scrollbar-corner {
   background: #F0EEE2;
 }
+
+/* CHATKORA v1.3.159 — center both bottom footer lines on mobile. */
+@media (max-width:680px){
+  .footer-bottom{
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+  }
+  .footer-bottom > *,
+  .footer-bottom .footer-policy-links{
+    flex:0 0 100%;
+    width:100%;
+    justify-content:center;
+    text-align:center;
+  }
+}

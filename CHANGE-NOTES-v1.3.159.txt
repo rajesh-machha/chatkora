@@ -1,0 +1,17 @@
+CHATKORA v1.3.159 — Mobile Footer Bottom Alignment
+
+Change:
+- Center the copyright line and the privacy/terms/shipping policy links at the very bottom of the storefront on mobile screens (max-width: 680px).
+- Keep desktop footer alignment unchanged.
+- No markup, typography, colors, spacing, links, or other footer behaviours intentionally changed.
+
+Delivery:
+- src/app/globals.css (complete stylesheet)
+
+Baseline:
+- Builds on the v1.3.158 font-loading refinement baseline.
+- v1.3.158 remains unchanged.
+
+Validation:
+- CSS source-level inspection completed.
+- Production build and visual browser regression testing not performed.
