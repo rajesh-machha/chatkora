@@ -1,0 +1,19 @@
+CHATKORA v1.3.143 — Page-Specific Policy Hero Illustrations
+
+Pages:
+- /privacy — shield, lock and protected information visual
+- /terms — balance scales, terms books and checklist visual
+- /shipping-returns — delivery parcel, route and returns visual
+
+Complete changed files:
+- src/components/policy-page.tsx
+- src/app/globals.css
+
+New page-specific assets:
+- public/brand/chatkora-privacy-policy-hero.webp
+- public/brand/chatkora-terms-policy-hero.webp
+- public/brand/chatkora-shipping-policy-hero.webp
+
+The shared policy component selects the appropriate artwork by page kind.
+Existing policy text, section content, index navigation, and contact content are preserved.
+The stylesheet retains the previous footer/WhatsApp/hero decoration changes and provides responsive desktop, tablet and mobile layout rules.

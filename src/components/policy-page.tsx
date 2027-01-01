@@ -1,5 +1,7 @@
+'use client';
+
+import { useEffect, useState } from 'react';
 import Link from 'next/link';
-import BackToTop from './back-to-top';
 
 type PolicySection = { title: string; paragraphs?: string[]; bullets?: string[] };
 type PolicyPageProps = { eyebrow: string; title: string; intro: string; updated: string; sections: PolicySection[] };
@@ -9,9 +11,20 @@ function sectionId(title: string) {
 }
 
 export default function PolicyPage({ eyebrow, title, intro, updated, sections }: PolicyPageProps) {
+  const [showScrollTop, setShowScrollTop] = useState(false);
+
+  useEffect(() => {
+    const updateScrollTopVisibility = () => {
+      setShowScrollTop(window.scrollY > 320);
+    };
+
+    updateScrollTopVisibility();
+    window.addEventListener('scroll', updateScrollTopVisibility, { passive: true });
+    return () => window.removeEventListener('scroll', updateScrollTopVisibility);
+  }, []);
   const kind = title.startsWith('Privacy') ? 'privacy' : title.startsWith('Terms') ? 'terms' : 'shipping';
   const descriptor = kind === 'privacy' ? 'Clarity. Care. Confidence.' : kind === 'terms' ? 'A thoughtful way to do business.' : 'Good things, delivered with care.';
-  return <main className={`policy-page policy-${kind}`}>
+  return <main id="policy-top" className={`policy-page policy-${kind}`}>
     <header className="policy-header">
       <Link href="/" className="policy-brand" aria-label="CHATKORA home"><img src="/brand/chatkora-approved-logo-reference.png" alt="CHATKORA — Flavour That Brings Food Alive." /></Link>
       <Link className="policy-back" href="/"> <span aria-hidden="true">←</span> Back to Home</Link>
@@ -25,14 +38,20 @@ export default function PolicyPage({ eyebrow, title, intro, updated, sections }:
         <p className="policy-intro">{intro}</p>
         <div className="policy-meta"><span className="policy-meta-dot" /> Last updated: {updated}</div>
       </div>
-      <div className="policy-hero-art" aria-hidden="true">
-        <span className="policy-art-orbit policy-art-orbit-one" />
-        <span className="policy-art-orbit policy-art-orbit-two" />
-        <span className="policy-art-leaf policy-art-leaf-one" />
-        <span className="policy-art-leaf policy-art-leaf-two" />
-        <span className="policy-art-leaf policy-art-leaf-three" />
-        <span className="policy-art-stamp">C</span>
-        <span className="policy-art-caption">MADE WITH CARE<br/>SHARED WITH HEART</span>
+      <div className={`policy-hero-art policy-hero-art-${kind}`}>
+        <img
+          src={`/brand/policy/chatkora-${kind}-illustration.svg`}
+          alt={
+            kind === 'privacy'
+              ? 'Illustration of a protected customer information document with a shield and lock.'
+              : kind === 'terms'
+                ? 'Illustration of balanced scales and a clearly presented agreement document.'
+                : 'Illustration of a carefully packed parcel with a delivery route and return arrows.'
+          }
+          width="640"
+          height="440"
+          loading="eager"
+        />
       </div>
     </section>
 
@@ -53,8 +72,19 @@ export default function PolicyPage({ eyebrow, title, intro, updated, sections }:
       </article>
     </div>
 
-    <BackToTop />
-
     <footer className="policy-footer"><Link href="/" className="policy-footer-brand" aria-label="CHATKORA home"><img src="/brand/chatkora-approved-logo-reference.png" alt="CHATKORA — Flavour That Brings Food Alive." /></Link><nav aria-label="Policy pages"><Link href="/privacy">Privacy</Link><Link href="/terms">Terms</Link><Link href="/shipping-returns">Shipping &amp; Returns</Link></nav><span>Flavour That Brings Food Alive.</span></footer>
+
+    <a
+      className={`policy-scroll-top${showScrollTop ? ' is-visible' : ''}`}
+      href="#policy-top"
+      aria-label="Scroll to top"
+      title="Back to top"
+      aria-hidden={!showScrollTop}
+      tabIndex={showScrollTop ? 0 : -1}
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M12 19V5M6.5 10.5 12 5l5.5 5.5" />
+      </svg>
+    </a>
   </main>;
 }

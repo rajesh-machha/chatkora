@@ -1,0 +1,15 @@
+CHATKORA v1.3.142 — Policy Page Brand Illustration
+Complete changed files:
+- src/components/policy-page.tsx
+- src/app/globals.css
+New asset:
+- public/brand/chatkora-policy-illustration.webp
+
+The shared PolicyPage component is used by:
+- /privacy
+- /terms
+- /shipping-returns
+
+The previous CSS-generated orbit, leaves, and C monogram are replaced by the supplied CHATKORA mint-leaf shield, lock, and chutney illustration.
+Existing policy copy and page structure are unchanged.
+The package also carries forward the mobile footer alignment, 1.3x WhatsApp icon, and hero quarter-circle removal rules.

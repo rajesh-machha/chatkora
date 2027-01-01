@@ -1,0 +1,18 @@
+CHATKORA v1.3.146 — Dynamic Policy Back-to-Top Button
+
+Applies to Privacy Policy, Terms & Conditions, and Shipping & Returns through the shared PolicyPage component.
+
+Behaviour:
+- Hidden at the top of the page.
+- Appears after the visitor scrolls more than 320px.
+- Fades/slides into view and hides again when returning near the top.
+- Hidden control is removed from keyboard tab order and accessibility tree.
+- Visible button opacity is 75%; hover/focus increases opacity for clarity.
+- Existing icon-only design, position, safe-area spacing, and top anchor retained.
+
+Complete files:
+- src/components/policy-page.tsx
+- src/app/globals.css
+- public/brand/policy/chatkora-privacy-illustration.svg
+- public/brand/policy/chatkora-terms-illustration.svg
+- public/brand/policy/chatkora-shipping-illustration.svg
