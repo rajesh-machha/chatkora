@@ -1,0 +1,16 @@
+CHATKORA v1.3.163 — Logo Click Scrolls to Absolute Page Top
+
+Issue
+The logo link targeted the hero section (#top). Because the site header is sticky, scrolling the hero section into view positioned the hero behind the sticky header, leaving the top of the hero obscured. CSS scroll-margin-top: 0 could not correct this anchor/overlay behaviour.
+
+Fix
+The main CHATKORA logo click now prevents the #top anchor navigation and calls window.scrollTo({ top: 0, behavior: 'smooth' }). It also clears the active navigation state and closes the mobile menu. This takes the page viewport to the absolute document top, above the announcement bar and sticky header.
+
+Scope
+- Changed: src/app/page.tsx (complete file)
+- Other header links and their approved spacing remain unchanged.
+- No CSS changes.
+
+Validation
+- Source-level change verified: exactly one main brand anchor updated.
+- Production build and browser testing not performed.

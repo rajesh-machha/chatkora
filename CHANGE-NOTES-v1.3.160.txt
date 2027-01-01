@@ -1,0 +1,10 @@
+CHATKORA v1.3.160 – Header Navigation Scroll Offset
+
+Change:
+- Added a 16px scroll-margin-top to homepage section targets used by the top navigation.
+- This leaves a small breathing gap after smooth scrolling, addressing the reported 10–20px overscroll.
+- Desktop and mobile use the same small offset; no header, section layout, typography, or footer styling is changed.
+
+File: src/app/globals.css
+Baseline: v1.3.159, preserving v1.3.158 as the frozen performance baseline.
+Validation: CSS source inspection and archive integrity only. Browser validation is pending.

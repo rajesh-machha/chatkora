@@ -1,0 +1,16 @@
+CHATKORA v1.3.162 — Main Brand Logo Top Alignment
+
+Changed file:
+- src/app/globals.css (complete file)
+
+Change:
+- Main CHATKORA logo/brand click target (#top): removed the 18px scroll offset and set scroll-margin-top to 0, so it returns fully to the top edge.
+- All header navigation spacing from v1.3.161 is preserved: Shop and CHATKORA Experience remain at 16px; Our Story, For Business, and Contact remain at 34px.
+
+Scope:
+- CSS-only patch, cumulative from v1.3.161. No navigation handlers or other features changed.
+- Frozen baselines remain untouched.
+
+Validation:
+- Source-level change verified and ZIP integrity checked.
+- No production build or browser interaction test was run as part of this patch.

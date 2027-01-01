@@ -1827,3 +1827,23 @@ body,
     text-align:center;
   }
 }
+
+/* v1.3.160: preserve the approved navigation spacing for Shop and
+   CHATKORA Experience. */
+#shop,
+#experience {
+  scroll-margin-top: 16px;
+}
+
+/* v1.3.161: add 18px of extra breathing room for the remaining header
+   destinations and the main brand/logo home link. */
+#story,
+#b2b,
+#contact {
+  scroll-margin-top: 34px;
+}
+
+/* v1.3.162: the main brand/logo returns fully to the top edge. */
+#top {
+  scroll-margin-top: 0;
+}

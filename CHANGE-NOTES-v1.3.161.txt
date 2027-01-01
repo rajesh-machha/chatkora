@@ -1,0 +1,18 @@
+CHATKORA v1.3.161 — Header Navigation & Brand Scroll Spacing
+
+Changed file:
+- src/app/globals.css (complete file)
+
+Changes:
+- Shop: retained 16px scroll margin (unchanged; already approved).
+- CHATKORA Experience: retained 16px scroll margin (unchanged; already approved).
+- Our Story, For Business, and Contact: increased scroll margin from 16px to 34px, adding 18px of extra spacing.
+- Main CHATKORA logo/brand home link (#top): added an 18px scroll margin.
+
+Scope:
+- CSS-only adjustment. No navigation handlers, page content, or other features changed.
+- Built cumulatively from v1.3.160. Frozen baselines remain untouched.
+
+Validation:
+- Source-level change verified and ZIP integrity checked.
+- No production build or browser interaction test was run as part of this patch.
