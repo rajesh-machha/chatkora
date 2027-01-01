@@ -1458,6 +1458,9 @@
 .footer-phone-row{display:inline-flex;align-items:center;gap:7px;line-height:1.55}
 .footer-phone-row .footer-whatsapp-link{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;line-height:1}
 .footer-phone-row .footer-whatsapp-link svg{display:block;width:1em;height:1em;flex:0 0 1em}
+/* v1.3.136 — apply standard WhatsApp brand green to the footer icon. */
+.footer-phone-row .footer-whatsapp-link svg{fill:#25D366;color:#25D366}
+
 
 
 /* v1.3.135 — 75% opacity thumbnail surfaces */
