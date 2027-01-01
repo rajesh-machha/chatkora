@@ -1,0 +1,12 @@
+CHATKORA v1.3.157 – Remaining Image Delivery Refinement
+
+Based on the v1.3.156 working source and production Lighthouse report (1 Jan 2027, 5:32 PM).
+
+Changes:
+- Added a lossless WebP derivative of the approved transparent logo; the original PNG master remains unchanged. Updated homepage and policy-page logo references to the derivative.
+- Resized the three 900x900 experience background images to 720x720 and re-encoded as WebP quality 82.
+- Resized the 200g pouch and 250g jar back-label preview images to max 600x800 and re-encoded as WebP quality 84.
+- Added intrinsic width/height attributes to the hero leaf and story artwork images flagged by Lighthouse.
+- No layout, product content, or interaction logic changes.
+
+Validation: asset dimensions, file existence, source reference consistency and ZIP integrity checked. No production build, browser visual test or Lighthouse retest performed.

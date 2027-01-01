@@ -26,7 +26,7 @@ export default function PolicyPage({ eyebrow, title, intro, updated, sections }:
   const descriptor = kind === 'privacy' ? 'Clarity. Care. Confidence.' : kind === 'terms' ? 'A thoughtful way to do business.' : 'Good things, delivered with care.';
   return <main id="policy-top" className={`policy-page policy-${kind}`}>
     <header className="policy-header">
-      <Link href="/" className="policy-brand" aria-label="CHATKORA home"><img src="/brand/chatkora-approved-logo-reference.png" alt="CHATKORA — Flavour That Brings Food Alive." /></Link>
+      <Link href="/" className="policy-brand" aria-label="CHATKORA home"><img src="/brand/chatkora-approved-logo-reference.webp" alt="CHATKORA — Flavour That Brings Food Alive." /></Link>
       <Link className="policy-back" href="/"> <span aria-hidden="true">←</span> Back to Home</Link>
     </header>
 
@@ -72,7 +72,7 @@ export default function PolicyPage({ eyebrow, title, intro, updated, sections }:
       </article>
     </div>
 
-    <footer className="policy-footer"><Link href="/" className="policy-footer-brand" aria-label="CHATKORA home"><img src="/brand/chatkora-approved-logo-reference.png" alt="CHATKORA — Flavour That Brings Food Alive." /></Link><nav aria-label="Policy pages"><Link href="/privacy">Privacy</Link><Link href="/terms">Terms</Link><Link href="/shipping-returns">Shipping &amp; Returns</Link></nav><span>Flavour That Brings Food Alive.</span></footer>
+    <footer className="policy-footer"><Link href="/" className="policy-footer-brand" aria-label="CHATKORA home"><img src="/brand/chatkora-approved-logo-reference.webp" alt="CHATKORA — Flavour That Brings Food Alive." /></Link><nav aria-label="Policy pages"><Link href="/privacy">Privacy</Link><Link href="/terms">Terms</Link><Link href="/shipping-returns">Shipping &amp; Returns</Link></nav><span>Flavour That Brings Food Alive.</span></footer>
 
     <a
       className={`policy-scroll-top${showScrollTop ? ' is-visible' : ''}`}
