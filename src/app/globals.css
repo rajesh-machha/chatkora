@@ -1634,3 +1634,18 @@
 @media(prefers-reduced-motion:reduce){
   .policy-scroll-top{transition:none}
 }
+
+
+/* CHATKORA v1.3.147 — explicitly apply the official WhatsApp brand green to the footer icon. */
+.footer-phone-row .footer-whatsapp-link{
+  color:#25D366 !important;
+}
+.footer-phone-row .footer-whatsapp-link svg,
+.footer-phone-row .footer-whatsapp-link svg path{
+  fill:#25D366 !important;
+  color:#25D366 !important;
+}
+.footer-phone-row .footer-whatsapp-link:hover{
+  color:#25D366 !important;
+  opacity:.85;
+}
