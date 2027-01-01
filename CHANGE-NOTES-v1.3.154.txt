@@ -1,0 +1,16 @@
+CHATKORA v1.3.154 — Self-hosted Google Fonts conversion
+
+Baseline: frozen v1.3.152 plus v1.3.153 branded scrollbar changes, from uploaded app(20270101-113737).zip.
+
+Changes:
+- Removed the Google Fonts CSS @import.
+- Added local WOFF2 @font-face definitions for Lato (400/700/900), Playfair Display (variable 400–900 normal and italic), and Poppins (400/500/600/700/800).
+- Added font files under public/fonts/ and retained the corresponding SIL Open Font License files.
+- Preserved existing font-family declarations, weights, styles, layout CSS and scrollbar styling.
+
+Validation:
+- Confirmed no fonts.googleapis.com or fonts.gstatic.com references remain in the modified stylesheet or included font assets.
+- Confirmed each referenced WOFF2 asset exists and is readable.
+- No application build or live-browser/network validation was performed.
+
+Deployment: copy src/app/globals.css and the complete public/fonts/ directory into the project at the same paths.
