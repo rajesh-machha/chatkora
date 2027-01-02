@@ -1,0 +1,5 @@
+CHATKORA v1.3.164 – Back-Label Replacement Patch
+
+Replace the five matching files under public/products/ with the files in this patch.
+Original filenames and folder paths are preserved. No source code or front-label assets are changed.
+The supplied v1.3.163 source archive already contained byte-identical copies of these five images at the same paths; this patch explicitly packages the latest supplied assets for straightforward replacement.
